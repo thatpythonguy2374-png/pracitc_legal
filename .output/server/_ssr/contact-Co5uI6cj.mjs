@@ -139,12 +139,12 @@ function ContactSection() {
 							/* @__PURE__ */ (0, import_jsx_runtime.jsx)(InfoCard, {
 								icon: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Phone, { size: 22 }),
 								title: "Phone",
-								value: "+91 11 0000 0000"
+								value: "+91 8076 319 608"
 							}),
 							/* @__PURE__ */ (0, import_jsx_runtime.jsx)(InfoCard, {
 								icon: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Mail, { size: 22 }),
 								title: "Email",
-								value: "hello@practiclegal.com"
+								value: "practiclegal1@gmail.com"
 							})
 						]
 					}),

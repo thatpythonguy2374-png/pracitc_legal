@@ -43,7 +43,7 @@ export default function DisclaimerModal() {
             <div className="flex max-h-[90svh] w-full max-w-xl flex-col bg-[var(--ink)] border border-white/10 p-5 shadow-xl rounded-md sm:p-8">
               <h2 className="text-lg sm:text-xl font-bold mb-4 text-white">Disclaimer</h2>
 
-              <div className="min-h-0 flex-1 text-white/70 text-sm leading-relaxed space-y-4 overflow-y-auto overscroll-contain pr-2">
+              <div className="min-h-0 flex-1 text-white/70 text-sm leading-relaxed text-justify space-y-4 overflow-y-auto overscroll-contain pr-2">
                 <p>
                   In accordance with the rules and regulations prescribed by the Bar Council of
                   India, advocates and law firms are prohibited from soliciting work or advertising

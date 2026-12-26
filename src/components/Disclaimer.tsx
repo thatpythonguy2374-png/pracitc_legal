@@ -13,7 +13,7 @@ export default function DisclaimerSection() {
           <div className="mx-auto max-w-4xl px-6 text-center">
             <p className="disclaimer-copy text-sm italic leading-relaxed text-muted-foreground">
               This page is intended solely for general informational purposes and should not be
-              construed as legal advice or as creating an advocate-client relationship.
+              construed as legal advice or as creating an advocate client relationship.
             </p>
           </div>
         </Reveal>

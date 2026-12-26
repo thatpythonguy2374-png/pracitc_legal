@@ -361,14 +361,14 @@ function FinalCTA() {
 							children: "Email"
 						}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
 							className: "mt-3 break-words text-white/80",
-							children: "hello@practiclegal.com"
+							children: "practiclegal1@gmail.com"
 						})] }),
 						/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
 							className: "text-xs uppercase tracking-[0.25em] text-primary",
 							children: "Call"
 						}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
 							className: "mt-3 text-white/80",
-							children: "+91 11 0000 0000"
+							children: "+91 8076 319 608"
 						})] }),
 						/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
 							className: "text-xs uppercase tracking-[0.25em] text-primary",

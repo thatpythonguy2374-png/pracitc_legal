@@ -162,9 +162,9 @@ function ContactSection() {
           <div className="mt-10 space-y-6 md:mt-14 md:space-y-8">
             <InfoCard icon={<MapPin size={22} />} title="Office Address" value="New Delhi, India" />
 
-            <InfoCard icon={<Phone size={22} />} title="Phone" value="+91 11 0000 0000" />
+            <InfoCard icon={<Phone size={22} />} title="Phone" value="+91 8076 319 608" />
 
-            <InfoCard icon={<Mail size={22} />} title="Email" value="hello@practiclegal.com" />
+            <InfoCard icon={<Mail size={22} />} title="Email" value="practiclegal1@gmail.com" />
           </div>
 
           {/* Quote */}

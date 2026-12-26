@@ -1,71 +1,75 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
+import Reveal from "@/components/Reveal";
+import { Stagger, StaggerItem } from "@/components/Stagger";
 
 export const Route = createFileRoute("/about")({
   head: () => ({
     meta: [
-      { title: "About Us — Practic Legal" },
+      { title: "About Us — PracticLegal" },
       {
         name: "description",
         content:
-          "Learn about Practic Legal — our story, values, leadership, and three decades of full-service legal counsel.",
+          "Get to know PracticLegal: our approach, our working culture and the advocates who make up our team.",
       },
-      { property: "og:title", content: "About Us — Practic Legal" },
+      { property: "og:title", content: "About Us — PracticLegal" },
       {
         property: "og:description",
-        content:
-          "Our story, values, and leadership across three decades of full-service legal counsel.",
+        content: "Our approach, our working culture and the people who make up PracticLegal.",
       },
     ],
   }),
   component: About,
 });
 
-const values = [
-  {
-    title: "Integrity",
-    body: "Ethics guide every mandate. We speak plainly, act consistently, and put the client's long-term interest ahead of the transaction.",
-  },
-  {
-    title: "Craft",
-    body: "Every brief, opinion, and closing binder reflects a standard of care refined over three decades of complex advisory.",
-  },
-  {
-    title: "Partnership",
-    body: "We embed with client teams, understand the commercial stakes, and stay accountable long after the deal closes.",
-  },
-  {
-    title: "Independence",
-    body: "Objective counsel, free of conflicts, delivered with the courage to give clients the advice they need — not the advice they want to hear.",
-  },
-];
+/* Same side padding as the header, so every section lines up with the logo */
+const container = "mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8 xl:px-10";
+const columns = "grid gap-8 lg:grid-cols-2 lg:gap-16";
+const copy = "space-y-5 text-justify hyphens-auto text-base leading-relaxed text-muted-foreground";
 
-const milestones = [
+/* To add another advocate, copy this object and change the details */
+const team = [
   {
-    year: "1993",
-    event: "Firm founded in New Delhi as a single-window commercial legal practice.",
+    name: "Ajit Singh",
+    role: "Founder & Principal Advocate",
+    photo: "", // e.g. "/team/ajit-singh.jpg" (file goes in public/team/)
+    credentials: ["B.A. LL.B. (Hons.)", "Enrolled in 2010", "Bar Council of Delhi"],
+    intro: [
+      "Ajit Singh is the Founder and Principal Advocate of PracticLegal, with over 16 years of experience in litigation. A graduate of Guru Gobind Singh Indraprastha University, Delhi, he commenced his legal practice in 2010.",
+    ],
+    civilIntro: "His principal area of practice is civil litigation, encompassing:",
+    civilMatters: [
+      "Property and title disputes",
+      "Partition suits",
+      "Suits for declaration, possession and injunction",
+      "Specific performance",
+      "Recovery proceedings",
+      "Landlord–tenant disputes",
+      "Probate and succession matters",
+      "Contractual disputes",
+    ],
+    sections: [
+      {
+        title: "Criminal Litigation",
+        body: "His criminal litigation practice includes conducting substantive criminal trials involving penal offences, alongside bail proceedings and prosecutions under the Negotiable Instruments Act.",
+      },
+      {
+        title: "Trial Advocacy",
+        body: "Trial advocacy forms the cornerstone of his practice, with particular emphasis on the formulation of pleadings, identification of evidentiary issues, examination and cross-examination of witnesses, appreciation of evidence and presentation of legal arguments.",
+      },
+      {
+        title: "Other Experience",
+        body: "His professional experience also extends to consumer disputes, matrimonial litigation, service matters and proceedings before the Debt Recovery Tribunal. He has handled legal matters for corporate entities, including Hero FinCorp and Shyam Spectra.",
+      },
+      {
+        title: "Courts",
+        body: "He primarily practises before the District Courts in Delhi and the High Court of Delhi.",
+      },
+    ],
+    philosophy:
+      "His professional philosophy is grounded in diligent representation and the effective application of law as an instrument for securing meaningful relief for his clients.",
   },
-  {
-    year: "2001",
-    event: "Restructuring & insolvency practice established, quickly recognized nationally.",
-  },
-  { year: "2009", event: "Mumbai office opens; capital markets and banking practices scale up." },
-  {
-    year: "2016",
-    event: "ESG and technology advisory desks launched in response to client demand.",
-  },
-  { year: "2021", event: "Singapore desk formalized to serve cross-border mandates across Asia." },
-  {
-    year: "2024",
-    event: "Over 200 professionals across three offices and global alliance network.",
-  },
-];
-
-const leadership = [
-  { name: "Eleanor Hart", role: "Chairman & Senior Partner" },
-  { name: "Arjun Mehra", role: "Founder & Managing Partner" },
-  { name: "Priya Anand", role: "Founder & Managing Partner" },
 ];
 
 function About() {
@@ -74,9 +78,8 @@ function About() {
       <SiteHeader />
       <PageHero />
       <Story />
-      <Values />
-      <Timeline />
-      <Leadership />
+      <Culture />
+      <Team />
       <CTA />
       <SiteFooter />
     </div>
@@ -93,141 +96,192 @@ function PageHero() {
             "radial-gradient(circle at 20% 30%, oklch(0.66 0.135 55 / 0.35), transparent 50%), radial-gradient(circle at 80% 70%, oklch(0.4 0.05 60 / 0.4), transparent 55%)",
         }}
       />
-      <div className="relative mx-auto max-w-7xl px-6 py-16 md:py-32">
-        <p className="eyebrow text-primary">About the Firm</p>
-        <h1 className="mt-4 font-display text-3xl font-extrabold uppercase leading-[1.05] tracking-tight sm:text-5xl md:text-6xl">
-          Counsel Built on <br />
-          <span className="text-primary">Three Decades</span> of Trust
-        </h1>
-        <p className="mt-8 max-w-2xl text-base leading-relaxed text-[var(--ink-foreground)]/75 sm:text-lg">
-          Practic Legal was founded in 1993 with a single conviction — that clients deserve a law
-          firm that thinks like a business partner, not just a legal vendor. That belief still
-          shapes how we work today.
-        </p>
-      </div>
+      <Stagger className={`relative py-16 md:py-28 ${container}`}>
+        <StaggerItem>
+          <h1 className="font-display text-3xl font-extrabold uppercase leading-[1.05] tracking-tight sm:text-5xl md:text-6xl">
+            About PracticLegal
+          </h1>
+        </StaggerItem>
+        <StaggerItem>
+          <p className="mt-8 max-w-2xl text-justify hyphens-auto text-base leading-relaxed text-[var(--ink-foreground)]/75 sm:text-lg">
+            We started PracticLegal with a simple belief: lawyers do better work when they share
+            what they know, hear different points of view and learn from one another’s experience.
+          </p>
+        </StaggerItem>
+      </Stagger>
     </section>
   );
 }
 
 function Story() {
   return (
-    <section className="mx-auto max-w-7xl px-6 py-16 md:py-24">
-      <div className="grid gap-12 lg:grid-cols-2 lg:items-center">
-        <div>
-          <p className="eyebrow">Our Story</p>
-          <h2 className="section-title mt-3 text-3xl md:text-4xl">
-            A Firm Built Around the Client
-          </h2>
+    <section className={`overflow-x-clip py-16 md:py-24 ${container}`}>
+      <div className={`${columns} lg:items-stretch`}>
+        <Reveal direction="left">
+          <p className="eyebrow">Who We Are</p>
+          <h2 className="section-title mt-3 text-3xl md:text-4xl">Different Strengths, One Team</h2>
           <span className="mt-4 block h-1 w-16 bg-primary" />
-          <div className="mt-8 space-y-5 text-base leading-relaxed text-muted-foreground">
-            <p>
-              We started with a small team of lawyers who believed that commercial legal advice
-              should be practical, timely, and shaped by the realities of running a business. Three
-              decades on, that founding idea has grown into a full-service practice spanning
-              corporate, finance, disputes, and regulatory advisory.
-            </p>
-            <p>
-              Our clients include listed companies, banks, funds, and governments. What connects
-              them is a shared expectation — that their counsel will be responsive, technically
-              excellent, and commercially aware.
-            </p>
-            <p>
-              We measure ourselves not by the volume of mandates, but by the length of the
-              relationships behind them.
-            </p>
-          </div>
-        </div>
-        <div className="aspect-[4/5] w-full rounded-sm bg-gradient-to-br from-muted to-secondary shadow-lg" />
+          <Stagger className={`mt-8 ${copy}`}>
+            <StaggerItem>
+              <p>
+                Our lawyers come from different backgrounds and work in different areas of law. That
+                mix matters to us. What one person knows well often helps the rest of us see a
+                problem more clearly.
+              </p>
+            </StaggerItem>
+            <StaggerItem>
+              <p>
+                Legal problems rarely fit neatly into one box. A property dispute can raise family,
+                criminal or commercial questions too, so we talk matters through and look at them
+                from more than one side.
+              </p>
+            </StaggerItem>
+          </Stagger>
+        </Reveal>
+        <Reveal direction="right">
+          <div className="h-full min-h-72 w-full rounded-sm bg-gradient-to-br from-muted to-secondary shadow-lg" />
+        </Reveal>
       </div>
     </section>
   );
 }
 
-function Values() {
+function Culture() {
   return (
     <section className="bg-secondary/50 py-16 md:py-24">
-      <div className="mx-auto max-w-7xl px-6">
-        <div className="text-center">
-          <p className="eyebrow">What we stand for</p>
-          <h2 className="section-title mt-3 text-3xl sm:text-4xl md:text-5xl">Our Values</h2>
-          <span className="mx-auto mt-4 block h-1 w-16 bg-primary" />
-        </div>
-        <div className="mt-16 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-          {values.map((v) => (
-            <article
-              key={v.title}
-              className="rounded-sm border border-border bg-card p-6 transition-all hover:-translate-y-1 hover:border-primary hover:shadow-xl sm:p-8"
-            >
-              <div className="mb-6 grid h-14 w-14 place-items-center rounded-sm bg-primary/10 font-display text-2xl font-bold text-primary">
-                ◆
-              </div>
-              <h3 className="font-display text-lg font-bold uppercase tracking-wide">{v.title}</h3>
-              <p className="mt-4 text-sm leading-relaxed text-muted-foreground">{v.body}</p>
-            </article>
-          ))}
-        </div>
-      </div>
-    </section>
-  );
-}
-
-function Timeline() {
-  return (
-    <section className="bg-[var(--ink)] py-16 text-[var(--ink-foreground)] md:py-24">
-      <div className="mx-auto max-w-7xl px-6">
-        <div className="grid gap-12 lg:grid-cols-3">
-          <div>
-            <p className="eyebrow">The Journey</p>
-            <h2 className="section-title mt-3 text-3xl sm:text-4xl md:text-5xl">Milestones</h2>
-            <span className="mt-4 block h-1 w-16 bg-primary" />
-            <p className="mt-6 max-w-sm text-base leading-relaxed text-white/70">
-              A snapshot of the moments that shaped the firm — from a small Delhi office to a
-              full-service practice across three cities.
-            </p>
-          </div>
-          <ol className="relative space-y-8 border-l border-white/15 pl-8 lg:col-span-2">
-            {milestones.map((m) => (
-              <li key={m.year} className="relative">
-                <span className="absolute -left-[37px] top-1 grid h-4 w-4 place-items-center rounded-full border-2 border-primary bg-[var(--ink)]" />
-                <p className="font-display text-2xl font-bold text-primary">{m.year}</p>
-                <p className="mt-2 max-w-xl text-base leading-relaxed text-white/80">{m.event}</p>
-              </li>
-            ))}
-          </ol>
-        </div>
-      </div>
-    </section>
-  );
-}
-
-function Leadership() {
-  return (
-    <section className="mx-auto max-w-7xl px-6 py-16 md:py-24">
-      <div className="flex flex-wrap items-end justify-between gap-6">
-        <div>
-          <p className="eyebrow">Leadership</p>
-          <h2 className="section-title mt-3 text-3xl sm:text-4xl md:text-5xl">
-            The People Behind the Firm
-          </h2>
+      <div className={`${columns} ${container}`}>
+        <Reveal>
+          <p className="eyebrow">How we work</p>
+          <h2 className="section-title mt-3 text-3xl md:text-4xl">Our Working Culture</h2>
           <span className="mt-4 block h-1 w-16 bg-primary" />
-        </div>
-        <Link
-          to="/"
-          hash="team"
-          className="text-xs font-semibold uppercase tracking-[0.25em] text-primary"
-        >
-          Meet the Full Team →
-        </Link>
+        </Reveal>
+        <Stagger className={copy}>
+          <StaggerItem>
+            <p>
+              We like open conversations. People are encouraged to ask questions, disagree politely
+              and think for themselves. When a matter touches several branches of law, we bring
+              those views to the same table.
+            </p>
+          </StaggerItem>
+          <StaggerItem>
+            <p>
+              We also never really stop studying. Reading, legal research and mentoring are part of
+              everyday work here, because the law keeps changing and we need to keep up with it.
+            </p>
+          </StaggerItem>
+        </Stagger>
       </div>
-      <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-        {leadership.map((m) => (
-          <div key={m.name} className="group">
-            <div className="aspect-[3/4] overflow-hidden rounded-sm bg-gradient-to-br from-muted to-border" />
-            <h3 className="mt-4 font-display text-base font-bold uppercase tracking-wide group-hover:text-primary">
-              {m.name}
-            </h3>
-            <p className="mt-1 text-xs uppercase tracking-widest text-muted-foreground">{m.role}</p>
-          </div>
+    </section>
+  );
+}
+
+function Team() {
+  return (
+    <section className={`overflow-x-clip py-16 md:py-24 ${container}`}>
+      <div className={columns}>
+        <Reveal>
+          <p className="eyebrow">The people</p>
+          <h2 className="section-title mt-3 text-3xl md:text-4xl">Our Team</h2>
+          <span className="mt-4 block h-1 w-16 bg-primary" />
+        </Reveal>
+        <Stagger className={copy}>
+          <StaggerItem>
+            <p>
+              Our team includes advocates at different stages of their careers, some with more than
+              15 years in the legal profession.
+            </p>
+          </StaggerItem>
+          <StaggerItem>
+            <p>
+              Senior advocates bring their courtroom experience. Younger colleagues bring current
+              research and a fresh way of looking at things. We work side by side, and everyone adds
+              something to what the firm knows and how it works.
+            </p>
+          </StaggerItem>
+        </Stagger>
+      </div>
+
+      <div className="mt-12 divide-y divide-border border-y border-border">
+        {team.map((member) => (
+          <article key={member.name} className="grid gap-10 py-12 lg:grid-cols-12 lg:gap-16">
+            {/* Photo and name: stays in view on desktop while the bio scrolls */}
+            <div className="lg:col-span-4">
+              <div className="mx-auto max-w-sm lg:sticky lg:top-24">
+                <Reveal direction="left">
+                  {member.photo ? (
+                    <img
+                      src={member.photo}
+                      alt={member.name}
+                      className="aspect-[3/4] w-full rounded-sm object-cover shadow-lg"
+                    />
+                  ) : (
+                    <div className="aspect-[3/4] w-full rounded-sm bg-gradient-to-br from-muted to-border shadow-lg" />
+                  )}
+                  <h3 className="mt-6 font-display text-2xl font-bold uppercase tracking-wide">
+                    {member.name}
+                  </h3>
+                  <p className="mt-2 text-xs uppercase tracking-widest text-primary">
+                    {member.role}
+                  </p>
+                  <ul className="mt-4 flex flex-wrap gap-2">
+                    {member.credentials.map((item) => (
+                      <li
+                        key={item}
+                        className="rounded-sm border border-border bg-card px-3 py-1.5 text-xs text-muted-foreground"
+                      >
+                        {item}
+                      </li>
+                    ))}
+                  </ul>
+                </Reveal>
+              </div>
+            </div>
+
+            {/* Bio */}
+            <div className="space-y-10 text-base leading-relaxed text-muted-foreground lg:col-span-8">
+              <Reveal>
+                <div className="space-y-4 hyphens-auto text-justify text-lg">
+                  {member.intro.map((text) => (
+                    <p key={text}>{text}</p>
+                  ))}
+                </div>
+              </Reveal>
+
+              <div>
+                <Reveal>
+                  <h4 className="font-display text-lg font-bold uppercase text-foreground">
+                    Civil Litigation
+                  </h4>
+                  <p className="mt-3">{member.civilIntro}</p>
+                </Reveal>
+                <Stagger className="mt-5 grid gap-x-10 gap-y-3 sm:grid-cols-2">
+                  {member.civilMatters.map((item) => (
+                    <StaggerItem key={item}>
+                      <div className="flex items-start gap-3">
+                        <span className="mt-2 h-2 w-2 shrink-0 rounded-full bg-primary" />
+                        <p>{item}</p>
+                      </div>
+                    </StaggerItem>
+                  ))}
+                </Stagger>
+              </div>
+
+              {member.sections.map((section) => (
+                <Reveal key={section.title}>
+                  <h4 className="font-display text-lg font-bold uppercase text-foreground">
+                    {section.title}
+                  </h4>
+                  <p className="mt-3 hyphens-auto text-justify">{section.body}</p>
+                </Reveal>
+              ))}
+
+              <Reveal>
+                <blockquote className="border-l-4 border-primary bg-secondary/50 p-6 text-lg text-foreground">
+                  {member.philosophy}
+                </blockquote>
+              </Reveal>
+            </div>
+          </article>
         ))}
       </div>
     </section>
@@ -237,23 +291,24 @@ function Leadership() {
 function CTA() {
   return (
     <section className="bg-secondary/50 py-14 md:py-20">
-      <div className="mx-auto max-w-4xl px-6 text-center">
-        <p className="eyebrow">Work with us</p>
-        <h2 className="section-title mt-3 text-3xl md:text-4xl">
-          Have a matter you'd like to discuss?
-        </h2>
-        <span className="mx-auto mt-4 block h-1 w-16 bg-primary" />
-        <p className="mx-auto mt-6 max-w-xl text-base leading-relaxed text-muted-foreground">
-          Tell us about your situation and a member of our team will respond within one business
-          day.
-        </p>
-        <Link
-          to="/"
-          hash="contact"
-          className="mt-8 inline-flex items-center rounded-sm bg-primary px-7 py-3 text-sm font-semibold uppercase tracking-widest text-primary-foreground transition-transform hover:-translate-y-0.5"
-        >
-          Get In Touch
-        </Link>
+      <div className={`${columns} ${container}`}>
+        <Reveal>
+          <p className="eyebrow">Contact</p>
+          <h2 className="section-title mt-3 text-3xl md:text-4xl">Have a question for us?</h2>
+          <span className="mt-4 block h-1 w-16 bg-primary" />
+        </Reveal>
+        <Reveal delay={0.15}>
+          <p className="text-justify hyphens-auto text-base leading-relaxed text-muted-foreground">
+            If you would like to know more about the firm or our areas of practice, please write to
+            us.
+          </p>
+          <Link
+            to="/contact"
+            className="mt-8 inline-flex items-center rounded-sm bg-primary px-7 py-3 text-sm font-semibold uppercase tracking-widest text-primary-foreground transition-transform hover:-translate-y-0.5"
+          >
+            Contact Us
+          </Link>
+        </Reveal>
       </div>
     </section>
   );
