@@ -2,28 +2,12 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
 import Reveal from "@/components/Reveal";
+import { seo } from "@/lib/seo";
 
 import DisclaimerSection from "@/components/Disclaimer";
 
 export const Route = createFileRoute("/practice/criminal-matters/bail-and-anticipatory")({
-  head: () => ({
-    meta: [
-      { title: "Bail & Anticipatory — Criminal Matters | Practic Legal" },
-      {
-        name: "description",
-        content:
-          "Criminal defence, bail and anticipatory bail applications, and representation in criminal proceedings before trial courts, appellate courts, and other competent authorities.",
-      },
-      { property: "og:title", content: "Bail & Anticipatory — Criminal Matters | Practic Legal" },
-      {
-        property: "og:description",
-        content:
-          "Criminal defence, bail and anticipatory bail applications, and representation in criminal proceedings before trial courts, appellate courts, and other competent authorities.",
-      },
-      { property: "og:type", content: "article" },
-      { name: "twitter:card", content: "summary_large_image" },
-    ],
-  }),
+  head: () => seo("/practice/criminal-matters/bail-and-anticipatory"),
   component: RouteComponent,
 });
 

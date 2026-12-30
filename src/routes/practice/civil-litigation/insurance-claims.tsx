@@ -5,26 +5,10 @@ import Reveal from "@/components/Reveal";
 import { Stagger, StaggerItem } from "@/components/Stagger";
 import InsuranceClaimsSection from "@/components/InsuranceClaimsSection";
 import DisclaimerSection from "@/components/Disclaimer";
+import { seo } from "@/lib/seo";
 
 export const Route = createFileRoute("/practice/civil-litigation/insurance-claims")({
-  head: () => ({
-    meta: [
-      { title: "Insurance Claims — Civil Litigation | Practic Legal" },
-      {
-        name: "description",
-        content:
-          "Urgent applications to preserve the status quo, restrain third parties, and protect assets pending trial.",
-      },
-      { property: "og:title", content: "Insurance Claims — Civil Litigation | Practic Legal" },
-      {
-        property: "og:description",
-        content:
-          "Urgent applications to preserve the status quo, restrain third parties, and protect assets pending trial.",
-      },
-      { property: "og:type", content: "article" },
-      { name: "twitter:card", content: "summary_large_image" },
-    ],
-  }),
+  head: () => seo("/practice/civil-litigation/insurance-claims"),
   component: CivilLitigationInsuranceClaimsPage,
 });
 

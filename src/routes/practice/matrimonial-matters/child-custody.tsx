@@ -2,28 +2,12 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
 import Reveal from "@/components/Reveal";
-import { Stagger, StaggerItem } from "@/components/Stagger";
+
 import DisclaimerSection from "@/components/Disclaimer";
+import { seo } from "@/lib/seo";
 
 export const Route = createFileRoute("/practice/matrimonial-matters/child-custody")({
-  head: () => ({
-    meta: [
-      { title: "Child Custody — Matrimonial Matters | Practic Legal" },
-      {
-        name: "description",
-        content:
-          "Custody, guardianship, and visitation matters guided always by the welfare of the child.",
-      },
-      { property: "og:title", content: "Child Custody — Matrimonial Matters | Practic Legal" },
-      {
-        property: "og:description",
-        content:
-          "Custody, guardianship, and visitation matters guided always by the welfare of the child.",
-      },
-      { property: "og:type", content: "article" },
-      { name: "twitter:card", content: "summary_large_image" },
-    ],
-  }),
+  head: () => seo("/practice/matrimonial-matters/child-custody"),
   component: MatrimonialMattersChildCustodyPage,
 });
 

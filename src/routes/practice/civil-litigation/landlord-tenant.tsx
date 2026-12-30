@@ -4,26 +4,10 @@ import { SiteFooter } from "@/components/SiteFooter";
 import Reveal from "@/components/Reveal";
 import DisclaimerSection from "@/components/Disclaimer";
 import { Stagger, StaggerItem } from "@/components/Stagger";
+import { seo } from "@/lib/seo";
 
 export const Route = createFileRoute("/practice/civil-litigation/landlord-tenant")({
-  head: () => ({
-    meta: [
-      { title: "Landlord Tenant — Civil Litigation | Practic Legal" },
-      {
-        name: "description",
-        content:
-          "Appellate advocacy before district courts, High Courts, and the Supreme Court on questions of fact and law.",
-      },
-      { property: "og:title", content: "Landlord Tenant — Civil Litigation | Practic Legal" },
-      {
-        property: "og:description",
-        content:
-          "Appellate advocacy before district courts, High Courts, and the Supreme Court on questions of fact and law.",
-      },
-      { property: "og:type", content: "article" },
-      { name: "twitter:card", content: "summary_large_image" },
-    ],
-  }),
+  head: () => seo("/practice/civil-litigation/landlord-tenant"),
   component: CivilLitigationLandlordTenantPage,
 });
 

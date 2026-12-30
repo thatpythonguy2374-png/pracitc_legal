@@ -9,7 +9,9 @@ import {
 } from "@tanstack/react-router";
 import { useEffect, type ReactNode } from "react";
 import DisclaimerModal from "@/components/DisclaimerModal";
-
+import favicon from "../components/public/favicon.ico";
+import favicon32 from "../components/public/favicon-32x32.png";
+import apple from "../components/public/apple-touch-icon.png";
 import appCss from "../styles.css?url";
 
 function NotFoundComponent() {
@@ -100,6 +102,9 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         rel: "stylesheet",
         href: "https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap",
       },
+      { rel: "icon", href: favicon, sizes: "any" },
+      { rel: "icon", type: "image/png", sizes: "32x32", href: favicon32 },
+      { rel: "apple-touch-icon", sizes: "180x180", href: apple },
     ],
   }),
   shellComponent: RootShell,

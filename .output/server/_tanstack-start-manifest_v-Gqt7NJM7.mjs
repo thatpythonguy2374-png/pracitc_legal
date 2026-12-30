@@ -22,7 +22,7 @@ var tsrStartManifest = () => ({ routes: {
 			"/practice/criminal-matters/cyber-crimes-legal-representation",
 			"/practice/criminal-matters/economic-offences",
 			"/practice/criminal-matters/offences-against-the-human-body",
-			"/practice/criminal-matters/offences-aganist-property",
+			"/practice/criminal-matters/offences-against-property",
 			"/practice/criminal-matters/white-collar-crimes",
 			"/practice/intellectual-property-rights/intellectual-property",
 			"/practice/intellectual-property-rights/patent-registration",
@@ -218,11 +218,11 @@ var tsrStartManifest = () => ({ routes: {
 			"/assets/Disclaimer-CbSAYOZh.js"
 		]
 	},
-	"/practice/criminal-matters/offences-aganist-property": {
-		filePath: "D:/VS Code/practic_legal/pracitc_legal/src/routes/practice/criminal-matters/offences-aganist-property.tsx",
+	"/practice/criminal-matters/offences-against-property": {
+		filePath: "D:/VS Code/practic_legal/pracitc_legal/src/routes/practice/criminal-matters/offences-against-property.tsx",
 		children: void 0,
 		preloads: [
-			"/assets/offences-aganist-property-Dq5dVQnb.js",
+			"/assets/offences-against-property-Dq5dVQnb.js",
 			"/assets/SiteFooter-CCtMZZiw.js",
 			"/assets/Disclaimer-CbSAYOZh.js",
 			"/assets/Stagger-DJj_uV2I.js"

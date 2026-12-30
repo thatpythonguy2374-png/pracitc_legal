@@ -3,23 +3,10 @@ import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
 import Reveal from "@/components/Reveal";
 import { Stagger, StaggerItem } from "@/components/Stagger";
+import { seo } from "@/lib/seo";
 
 export const Route = createFileRoute("/about")({
-  head: () => ({
-    meta: [
-      { title: "About Us — PracticLegal" },
-      {
-        name: "description",
-        content:
-          "Get to know PracticLegal: our approach, our working culture and the advocates who make up our team.",
-      },
-      { property: "og:title", content: "About Us — PracticLegal" },
-      {
-        property: "og:description",
-        content: "Our approach, our working culture and the people who make up PracticLegal.",
-      },
-    ],
-  }),
+  head: () => seo("/about"),
   component: About,
 });
 
@@ -69,6 +56,135 @@ const team = [
     ],
     philosophy:
       "His professional philosophy is grounded in diligent representation and the effective application of law as an instrument for securing meaningful relief for his clients.",
+  },
+  {
+    name: "Abhinav Kumar",
+    role: "Principal Advocate",
+    photo: "", // e.g. "/team/abhinav-kumar.jpg" (file goes in public/team/)
+    credentials: ["Advocate", "LL.B., University of Delhi (2011)"],
+    intro: [
+      "Abhinav Kumar is a Delhi-based advocate with over a decade and a half of legal experience across litigation, dispute resolution, and advisory work. A 2011 graduate of the Faculty of Law, University of Delhi, his core practice focuses on Criminal Law, Arbitration, and Section 138 (Negotiable Instruments Act) matters.",
+    ],
+    civilIntro: "Core areas of practice include:",
+    civilMatters: [
+      "Criminal Law & Litigation",
+      "Domestic & Commercial Arbitration",
+      "Section 138 NI Act (Cheque Bounce) Matters",
+      "Legal Drafting, Notices & Advisory (including RWA Bye-Laws & MoUs)",
+    ],
+    sections: [
+      {
+        title: "Advisory Work",
+        body: "In addition to courtroom representation, Abhinav advises individuals and resident welfare associations on legal notices, constitutional bye-laws, and compliance documentation.",
+      },
+    ],
+    philosophy:
+      "Known for a pragmatic, thorough, and clear-headed approach, he emphasizes practical dispute resolution and precise drafting to protect his clients' interests.",
+  },
+  {
+    name: "Gaurav Kajla",
+    role: "Principal Advocate",
+    photo: "", // e.g. "/team/gaurav-kajla.jpg" (file goes in public/team/)
+    credentials: ["B.Com.", "LL.B.", "Enrolled in 2008", "Bar Council of Delhi"],
+    intro: [
+      "Gaurav Kajla holds a Bachelor’s degree in Commerce from the University of Delhi and a law degree from Chaudhary Charan Singh University, Meerut. Enrolled with the Bar Council of Delhi in 2008, he has extensive experience in banking, commercial and recovery matters.",
+    ],
+    civilIntro: "His practice primarily encompasses:",
+    civilMatters: [
+      "Commercial litigation",
+      "Debt recovery proceedings",
+      "Representation before Debt Recovery Tribunals (DRTs)",
+      "Advisory on banking transactions and regulatory compliance",
+      "Property due diligence and title verification",
+      "Scrutiny of property documents and title search reports",
+      "Legal opinions on the enforceability of securities",
+    ],
+    sections: [
+      {
+        title: "Empanelments",
+        body: "He is empanelled as an advocate with the Bank of Maharashtra and Punjab National Bank.",
+      },
+      {
+        title: "Background",
+        body: "His academic foundation in commerce complements his legal practice, bringing a broader understanding of the financial and commercial considerations underlying transactions and disputes.",
+      },
+    ],
+    philosophy: "",
+  },
+  {
+    name: "Mukesh Hooda",
+    role: "Associate Advocate",
+    photo: "", // e.g. "/team/mukesh-hooda.jpg" (file goes in public/team/)
+    credentials: ["B.Com.", "LL.B.", "Practising since 2018"],
+    intro: [
+      "Mukesh Hooda holds a Bachelor’s degree in Commerce from the University of Delhi and a law degree from Chaudhary Charan Singh University, Meerut. He commenced his legal practice in 2018, with a primary focus on matrimonial and family law.",
+    ],
+    civilIntro: "His matrimonial and family law practice encompasses:",
+    civilMatters: [
+      "Divorce proceedings by mutual consent",
+      "Contested divorce petitions",
+      "Maintenance and alimony claims",
+      "Child custody and visitation rights",
+      "Proceedings under the Protection of Women from Domestic Violence Act, 2005",
+    ],
+    sections: [
+      {
+        title: "Mediation & Settlements",
+        body: "He also assists parties in resolving matrimonial disputes through mediation and negotiated settlements, including the formulation of settlement terms concerning financial arrangements, custody and other ancillary matrimonial issues.",
+      },
+    ],
+    philosophy:
+      "Recognising the sensitive and personal nature of family disputes, his approach places emphasis on understanding the circumstances of each matter, safeguarding individual rights and exploring the possibility of amicable resolution wherever appropriate.",
+  },
+  {
+    name: "Amit Kumar Rawat",
+    role: "Associate Advocate",
+    photo: "", // e.g. "/team/amit-kumar-rawat.jpg" (file goes in public/team/)
+    credentials: ["LL.B.", "LL.M.", "Practising since 2010"],
+    intro: [
+      "Amit Kumar Rawat obtained his Bachelor’s and Master’s degrees in Law from Jiwaji University, Gwalior. He commenced his legal practice in 2010 with the State Bar Council of Madhya Pradesh and subsequently transferred his enrolment to the Bar Council of Delhi in 2019.",
+    ],
+    civilIntro: "His practice primarily encompasses:",
+    civilMatters: [
+      "Civil litigation and civil recovery",
+      "Enforcement of monetary claims",
+      "Matrimonial matters",
+      "Motor accident compensation claims (MACT)",
+      "Proceedings under the Negotiable Instruments Act, 1881 (cheque dishonour)",
+    ],
+    sections: [
+      {
+        title: "Tribunals & Corporate Work",
+        body: "His practice extends to representation before Motor Accident Claims Tribunals (MACT) in matters relating to compensation arising out of motor vehicle accidents. He is currently handling civil recovery matters for Shyam Spectra involving the recovery of outstanding commercial dues through civil proceedings.",
+      },
+    ],
+    philosophy: "",
+  },
+  {
+    name: "Lalit Maini",
+    role: "Associate Advocate",
+    photo: "", // e.g. "/team/lalit-maini.jpg" (file goes in public/team/)
+    credentials: ["B.Com.", "PG Diploma in Journalism", "M.A. (Social Work)", "LL.B."],
+    intro: [
+      "Lalit Maini holds a Bachelor’s degree in Commerce from the University of Delhi, a Postgraduate Diploma in Journalism from YMCA and a Master’s degree in Social Work from Calorx Teachers’ University. He obtained his law degree from Chaudhary Charan Singh University, Meerut.",
+    ],
+    civilIntro: "His practice primarily encompasses:",
+    civilMatters: [
+      "Contested and mutual consent divorce proceedings",
+      "Maintenance claims",
+      "Restitution of conjugal rights",
+      "Child custody and visitation disputes",
+      "Proceedings under the Protection of Women from Domestic Violence Act, 2005",
+      "Civil recovery suits and injunction proceedings",
+      "Proceedings under the Negotiable Instruments Act, 1881 (cheque dishonour)",
+    ],
+    sections: [
+      {
+        title: "Mediation & Perspective",
+        body: "He also assists in the resolution of matrimonial disputes through mediation and negotiated settlements. His academic background in journalism and social work brings an interdisciplinary perspective to legal practice, particularly in understanding the social and interpersonal dimensions of matrimonial disputes.",
+      },
+    ],
+    philosophy: "",
   },
 ];
 

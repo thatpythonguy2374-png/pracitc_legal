@@ -1,26 +1,10 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
+import { seo } from "@/lib/seo";
 
 export const Route = createFileRoute("/practice/matrimonial-matters/")({
-  head: () => ({
-    meta: [
-      { title: "Matrimonial Matters — Practic Legal" },
-      {
-        name: "description",
-        content:
-          "Sensitive, discreet counsel on divorce, maintenance, custody, and protection from domestic violence.",
-      },
-      { property: "og:title", content: "Matrimonial Matters — Practic Legal" },
-      {
-        property: "og:description",
-        content:
-          "Sensitive, discreet counsel on divorce, maintenance, custody, and protection from domestic violence.",
-      },
-      { property: "og:type", content: "website" },
-      { name: "twitter:card", content: "summary_large_image" },
-    ],
-  }),
+  head: () => seo("/practice/matrimonial-matters"),
   component: MatrimonialMattersPage,
 });
 

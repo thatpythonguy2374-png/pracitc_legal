@@ -109,11 +109,24 @@
     font-family: var(--font-body);
     -webkit-font-smoothing: antialiased;
   }
-  section p:not(.disclaimer-copy),
-  article p:not(.disclaimer-copy),
-  main p:not(.disclaimer-copy) {
+
+  /* Justify body copy */
+  :is(section, article, main, footer) :is(p, li, blockquote, dd):not(:where(.disclaimer-copy)) {
     text-align: justify;
+    hyphens: auto;
   }
+  /* Respect centred and right-aligned wrappers */
+  .text-center :is(p, li, blockquote, dd):not(:where(.disclaimer-copy)) {
+    text-align: center;
+  }
+  .text-right :is(p, li, blockquote, dd):not(:where(.disclaimer-copy)) {
+    text-align: right;
+  }
+  /* Don't justify menus and breadcrumbs */
+  :is(section, article, main, footer) nav li {
+    text-align: start;
+  }
+
   h1, h2, h3, h4, h5, h6 {
     font-family: var(--font-display);
     letter-spacing: -0.01em;
@@ -125,6 +138,14 @@
     font-size: 0.75rem;
     font-weight: 600;
     color: var(--color-primary);
+  }
+  /* Keep eyebrow labels from stretching */
+  :is(section, article, main, footer) p.eyebrow {
+    text-align: start;
+  }
+  .text-center p.eyebrow,
+  p.eyebrow.text-center {
+    text-align: center;
   }
   .section-title {
     font-family: var(--font-display);

@@ -2,31 +2,12 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
 import Reveal from "@/components/Reveal";
-import { Stagger, StaggerItem } from "@/components/Stagger";
+
 import DisclaimerSection from "@/components/Disclaimer";
+import { seo } from "@/lib/seo";
 
 export const Route = createFileRoute("/practice/criminal-matters/offences-against-the-human-body")({
-  head: () => ({
-    meta: [
-      { title: "Offences Aganist The Human Body — Criminal Matters | Practic Legal" },
-      {
-        name: "description",
-        content:
-          "Offences against the human body are among the most serious offences under criminal law, as they directly affect an individual’s life, physical integrity, personal liberty and dignity. ",
-      },
-      {
-        property: "og:title",
-        content: "Offences Aganist The Human Body — Criminal Matters | Practic Legal",
-      },
-      {
-        property: "og:description",
-        content:
-          "Offences against the human body are among the most serious offences under criminal law, as they directly affect an individual’s life, physical integrity, personal liberty and dignity. ",
-      },
-      { property: "og:type", content: "article" },
-      { name: "twitter:card", content: "summary_large_image" },
-    ],
-  }),
+  head: () => seo("/practice/criminal-matters/offences-against-the-human-body"),
   component: RouteComponent,
 });
 
@@ -64,7 +45,7 @@ function RouteComponent() {
             </p>
 
             <h1 className="text-5xl md:text-7xl font-extrabold leading-tight">
-              Offences Aganist
+              Offences Against
               <br />
               The Human Body
             </h1>
@@ -88,7 +69,7 @@ function RouteComponent() {
                 <p className="eyebrow">Overview</p>
 
                 <h2 className="section-title mt-3 text-3xl md:text-4xl">
-                  Offences Aganist The Human Body
+                  Offences Against The Human Body
                 </h2>
 
                 <span className="mt-4 block h-1 w-16 bg-primary" />

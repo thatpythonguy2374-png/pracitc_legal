@@ -4,31 +4,12 @@ import { SiteFooter } from "@/components/SiteFooter";
 import Reveal from "@/components/Reveal";
 import { Stagger, StaggerItem } from "@/components/Stagger";
 import DisclaimerSection from "@/components/Disclaimer";
+import { seo } from "@/lib/seo";
 
 export const Route = createFileRoute(
   "/practice/matrimonial-matters/restitution-of-conjugal-rights",
 )({
-  head: () => ({
-    meta: [
-      { title: "Restitution of Conjugal Rights — Matrimonial Matters | Practic Legal" },
-      {
-        name: "description",
-        content:
-          "Restitution of conjugal rights is a legal remedy that orders a deserting spouse to return to the matrimonial home and resume cohabitation",
-      },
-      {
-        property: "og:title",
-        content: "Restitution of Conjugal Rights — Matrimonial Matters | Practic Legal",
-      },
-      {
-        property: "og:description",
-        content:
-          "Restitution of conjugal rights is a legal remedy that orders a deserting spouse to return to the matrimonial home and resume cohabitation",
-      },
-      { property: "og:type", content: "article" },
-      { name: "twitter:card", content: "summary_large_image" },
-    ],
-  }),
+  head: () => seo("/practice/matrimonial-matters/restitution-of-conjugal-rights"),
   component: MatrimonialMattersRestitutionofConjugalRights,
 });
 

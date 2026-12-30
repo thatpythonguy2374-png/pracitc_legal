@@ -1,6 +1,6 @@
 import { Link } from "@tanstack/react-router";
 import { practiceNav } from "@/lib/practice-nav";
-import logo from "./public/logo.png";
+import logo from "./public/logo.webp";
 
 export function SiteFooter() {
   return (
@@ -99,7 +99,7 @@ export function SiteFooter() {
 
               <li className="flex items-start gap-3">
                 <span className="material-symbols-outlined text-primary">Email:</span>
-                <span>contact@practiclegal.com</span>
+                <span>practiclegal1@gmail.com</span>
               </li>
             </ul>
           </div>

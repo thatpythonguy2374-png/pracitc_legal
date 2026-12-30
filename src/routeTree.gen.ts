@@ -29,8 +29,8 @@ import { Route as PracticeCriminalMattersCrimesAgainstWomenRouteImport } from '.
 import { Route as PracticeCriminalMattersCriminalAppealsRouteImport } from './routes/practice/criminal-matters/criminal-appeals'
 import { Route as PracticeCriminalMattersCyberCrimesLegalRepresentationRouteImport } from './routes/practice/criminal-matters/cyber-crimes-legal-representation'
 import { Route as PracticeCriminalMattersEconomicOffencesRouteImport } from './routes/practice/criminal-matters/economic-offences'
+import { Route as PracticeCriminalMattersOffencesAgainstPropertyRouteImport } from './routes/practice/criminal-matters/offences-against-property'
 import { Route as PracticeCriminalMattersOffencesAgainstTheHumanBodyRouteImport } from './routes/practice/criminal-matters/offences-against-the-human-body'
-import { Route as PracticeCriminalMattersOffencesAganistPropertyRouteImport } from './routes/practice/criminal-matters/offences-aganist-property'
 import { Route as PracticeCriminalMattersWhiteCollarCrimesRouteImport } from './routes/practice/criminal-matters/white-collar-crimes'
 import { Route as PracticeIntellectualPropertyRightsIndexRouteImport } from './routes/practice/intellectual-property-rights/index'
 import { Route as PracticeIntellectualPropertyRightsIntellectualPropertyRouteImport } from './routes/practice/intellectual-property-rights/intellectual-property'
@@ -162,16 +162,16 @@ const PracticeCriminalMattersEconomicOffencesRoute =
     path: '/practice/criminal-matters/economic-offences',
     getParentRoute: () => rootRouteImport,
   } as any)
+const PracticeCriminalMattersOffencesAgainstPropertyRoute =
+  PracticeCriminalMattersOffencesAgainstPropertyRouteImport.update({
+    id: '/practice/criminal-matters/offences-against-property',
+    path: '/practice/criminal-matters/offences-against-property',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const PracticeCriminalMattersOffencesAgainstTheHumanBodyRoute =
   PracticeCriminalMattersOffencesAgainstTheHumanBodyRouteImport.update({
     id: '/practice/criminal-matters/offences-against-the-human-body',
     path: '/practice/criminal-matters/offences-against-the-human-body',
-    getParentRoute: () => rootRouteImport,
-  } as any)
-const PracticeCriminalMattersOffencesAganistPropertyRoute =
-  PracticeCriminalMattersOffencesAganistPropertyRouteImport.update({
-    id: '/practice/criminal-matters/offences-aganist-property',
-    path: '/practice/criminal-matters/offences-aganist-property',
     getParentRoute: () => rootRouteImport,
   } as any)
 const PracticeCriminalMattersWhiteCollarCrimesRoute =
@@ -271,8 +271,8 @@ export interface FileRoutesByFullPath {
   '/practice/criminal-matters/criminal-appeals': typeof PracticeCriminalMattersCriminalAppealsRoute
   '/practice/criminal-matters/cyber-crimes-legal-representation': typeof PracticeCriminalMattersCyberCrimesLegalRepresentationRoute
   '/practice/criminal-matters/economic-offences': typeof PracticeCriminalMattersEconomicOffencesRoute
+  '/practice/criminal-matters/offences-against-property': typeof PracticeCriminalMattersOffencesAgainstPropertyRoute
   '/practice/criminal-matters/offences-against-the-human-body': typeof PracticeCriminalMattersOffencesAgainstTheHumanBodyRoute
-  '/practice/criminal-matters/offences-aganist-property': typeof PracticeCriminalMattersOffencesAganistPropertyRoute
   '/practice/criminal-matters/white-collar-crimes': typeof PracticeCriminalMattersWhiteCollarCrimesRoute
   '/practice/intellectual-property-rights/intellectual-property': typeof PracticeIntellectualPropertyRightsIntellectualPropertyRoute
   '/practice/intellectual-property-rights/patent-registration': typeof PracticeIntellectualPropertyRightsPatentRegistrationRoute
@@ -308,8 +308,8 @@ export interface FileRoutesByTo {
   '/practice/criminal-matters/criminal-appeals': typeof PracticeCriminalMattersCriminalAppealsRoute
   '/practice/criminal-matters/cyber-crimes-legal-representation': typeof PracticeCriminalMattersCyberCrimesLegalRepresentationRoute
   '/practice/criminal-matters/economic-offences': typeof PracticeCriminalMattersEconomicOffencesRoute
+  '/practice/criminal-matters/offences-against-property': typeof PracticeCriminalMattersOffencesAgainstPropertyRoute
   '/practice/criminal-matters/offences-against-the-human-body': typeof PracticeCriminalMattersOffencesAgainstTheHumanBodyRoute
-  '/practice/criminal-matters/offences-aganist-property': typeof PracticeCriminalMattersOffencesAganistPropertyRoute
   '/practice/criminal-matters/white-collar-crimes': typeof PracticeCriminalMattersWhiteCollarCrimesRoute
   '/practice/intellectual-property-rights/intellectual-property': typeof PracticeIntellectualPropertyRightsIntellectualPropertyRoute
   '/practice/intellectual-property-rights/patent-registration': typeof PracticeIntellectualPropertyRightsPatentRegistrationRoute
@@ -346,8 +346,8 @@ export interface FileRoutesById {
   '/practice/criminal-matters/criminal-appeals': typeof PracticeCriminalMattersCriminalAppealsRoute
   '/practice/criminal-matters/cyber-crimes-legal-representation': typeof PracticeCriminalMattersCyberCrimesLegalRepresentationRoute
   '/practice/criminal-matters/economic-offences': typeof PracticeCriminalMattersEconomicOffencesRoute
+  '/practice/criminal-matters/offences-against-property': typeof PracticeCriminalMattersOffencesAgainstPropertyRoute
   '/practice/criminal-matters/offences-against-the-human-body': typeof PracticeCriminalMattersOffencesAgainstTheHumanBodyRoute
-  '/practice/criminal-matters/offences-aganist-property': typeof PracticeCriminalMattersOffencesAganistPropertyRoute
   '/practice/criminal-matters/white-collar-crimes': typeof PracticeCriminalMattersWhiteCollarCrimesRoute
   '/practice/intellectual-property-rights/intellectual-property': typeof PracticeIntellectualPropertyRightsIntellectualPropertyRoute
   '/practice/intellectual-property-rights/patent-registration': typeof PracticeIntellectualPropertyRightsPatentRegistrationRoute
@@ -385,8 +385,8 @@ export interface FileRouteTypes {
     | '/practice/criminal-matters/criminal-appeals'
     | '/practice/criminal-matters/cyber-crimes-legal-representation'
     | '/practice/criminal-matters/economic-offences'
+    | '/practice/criminal-matters/offences-against-property'
     | '/practice/criminal-matters/offences-against-the-human-body'
-    | '/practice/criminal-matters/offences-aganist-property'
     | '/practice/criminal-matters/white-collar-crimes'
     | '/practice/intellectual-property-rights/intellectual-property'
     | '/practice/intellectual-property-rights/patent-registration'
@@ -422,8 +422,8 @@ export interface FileRouteTypes {
     | '/practice/criminal-matters/criminal-appeals'
     | '/practice/criminal-matters/cyber-crimes-legal-representation'
     | '/practice/criminal-matters/economic-offences'
+    | '/practice/criminal-matters/offences-against-property'
     | '/practice/criminal-matters/offences-against-the-human-body'
-    | '/practice/criminal-matters/offences-aganist-property'
     | '/practice/criminal-matters/white-collar-crimes'
     | '/practice/intellectual-property-rights/intellectual-property'
     | '/practice/intellectual-property-rights/patent-registration'
@@ -459,8 +459,8 @@ export interface FileRouteTypes {
     | '/practice/criminal-matters/criminal-appeals'
     | '/practice/criminal-matters/cyber-crimes-legal-representation'
     | '/practice/criminal-matters/economic-offences'
+    | '/practice/criminal-matters/offences-against-property'
     | '/practice/criminal-matters/offences-against-the-human-body'
-    | '/practice/criminal-matters/offences-aganist-property'
     | '/practice/criminal-matters/white-collar-crimes'
     | '/practice/intellectual-property-rights/intellectual-property'
     | '/practice/intellectual-property-rights/patent-registration'
@@ -497,8 +497,8 @@ export interface RootRouteChildren {
   PracticeCriminalMattersCriminalAppealsRoute: typeof PracticeCriminalMattersCriminalAppealsRoute
   PracticeCriminalMattersCyberCrimesLegalRepresentationRoute: typeof PracticeCriminalMattersCyberCrimesLegalRepresentationRoute
   PracticeCriminalMattersEconomicOffencesRoute: typeof PracticeCriminalMattersEconomicOffencesRoute
+  PracticeCriminalMattersOffencesAgainstPropertyRoute: typeof PracticeCriminalMattersOffencesAgainstPropertyRoute
   PracticeCriminalMattersOffencesAgainstTheHumanBodyRoute: typeof PracticeCriminalMattersOffencesAgainstTheHumanBodyRoute
-  PracticeCriminalMattersOffencesAganistPropertyRoute: typeof PracticeCriminalMattersOffencesAganistPropertyRoute
   PracticeCriminalMattersWhiteCollarCrimesRoute: typeof PracticeCriminalMattersWhiteCollarCrimesRoute
   PracticeIntellectualPropertyRightsIntellectualPropertyRoute: typeof PracticeIntellectualPropertyRightsIntellectualPropertyRoute
   PracticeIntellectualPropertyRightsPatentRegistrationRoute: typeof PracticeIntellectualPropertyRightsPatentRegistrationRoute
@@ -658,18 +658,18 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof PracticeCriminalMattersEconomicOffencesRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/practice/criminal-matters/offences-against-property': {
+      id: '/practice/criminal-matters/offences-against-property'
+      path: '/practice/criminal-matters/offences-against-property'
+      fullPath: '/practice/criminal-matters/offences-against-property'
+      preLoaderRoute: typeof PracticeCriminalMattersOffencesAgainstPropertyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/practice/criminal-matters/offences-against-the-human-body': {
       id: '/practice/criminal-matters/offences-against-the-human-body'
       path: '/practice/criminal-matters/offences-against-the-human-body'
       fullPath: '/practice/criminal-matters/offences-against-the-human-body'
       preLoaderRoute: typeof PracticeCriminalMattersOffencesAgainstTheHumanBodyRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/practice/criminal-matters/offences-aganist-property': {
-      id: '/practice/criminal-matters/offences-aganist-property'
-      path: '/practice/criminal-matters/offences-aganist-property'
-      fullPath: '/practice/criminal-matters/offences-aganist-property'
-      preLoaderRoute: typeof PracticeCriminalMattersOffencesAganistPropertyRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/practice/criminal-matters/white-collar-crimes': {
@@ -800,10 +800,10 @@ const rootRouteChildren: RootRouteChildren = {
     PracticeCriminalMattersCyberCrimesLegalRepresentationRoute,
   PracticeCriminalMattersEconomicOffencesRoute:
     PracticeCriminalMattersEconomicOffencesRoute,
+  PracticeCriminalMattersOffencesAgainstPropertyRoute:
+    PracticeCriminalMattersOffencesAgainstPropertyRoute,
   PracticeCriminalMattersOffencesAgainstTheHumanBodyRoute:
     PracticeCriminalMattersOffencesAgainstTheHumanBodyRoute,
-  PracticeCriminalMattersOffencesAganistPropertyRoute:
-    PracticeCriminalMattersOffencesAganistPropertyRoute,
   PracticeCriminalMattersWhiteCollarCrimesRoute:
     PracticeCriminalMattersWhiteCollarCrimesRoute,
   PracticeIntellectualPropertyRightsIntellectualPropertyRoute:

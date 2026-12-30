@@ -133,9 +133,9 @@ var practiceNav = [
 				href: "/practice/criminal-matters/offences-against-the-human-body"
 			},
 			{
-				slug: "offences-aganist-property",
-				title: "Offences Aganist Property",
-				href: "/practice/criminal-matters/offences-aganist-property"
+				slug: "offences-against-property",
+				title: "Offences Against Property",
+				href: "/practice/criminal-matters/offences-against-property"
 			},
 			{
 				slug: "criminal-appeals",
@@ -489,7 +489,7 @@ function SiteFooter() {
 								children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
 									className: "material-symbols-outlined text-primary",
 									children: "Email:"
-								}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: "contact@practiclegal.com" })]
+								}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: "practiclegal1@gmail.com" })]
 							})
 						]
 					})] })

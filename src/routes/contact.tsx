@@ -1,22 +1,13 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { motion } from "framer-motion";
-import { MapPin, Phone, Mail, ArrowRight } from "lucide-react";
+import { MapPin, Phone, Mail } from "lucide-react";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
+import { ContactForm } from "@/components/ContactForm";
+import { seo } from "@/lib/seo";
 
 export const Route = createFileRoute("/contact")({
-  head: () => ({
-    meta: [
-      {
-        title: "Contact Practic Legal | Speak With Our Legal Experts",
-      },
-      {
-        name: "description",
-        content:
-          "Contact Practic Legal for expert legal advice across litigation, corporate law, consumer disputes, and real estate matters.",
-      },
-    ],
-  }),
+  head: () => seo("/contact"),
   component: ContactPage,
 });
 
@@ -34,12 +25,7 @@ function ContactPage() {
 
 function HeroSection() {
   return (
-    <section
-      className="relative overflow-hidden bg-[var(--ink)] text-[var(--ink-foreground)]"
-      style={{
-        backgroundImage: `url()`,
-      }}
-    >
+    <section className="relative overflow-hidden bg-[var(--ink)] text-[var(--ink-foreground)]">
       {/* Dark Overlay */}
 
       <div className="absolute inset-0 bg-black/70" />
@@ -80,54 +66,24 @@ function HeroSection() {
     </section>
   );
 }
+
+function InfoCard({ icon, title, value }: { icon: React.ReactNode; title: string; value: string }) {
+  return (
+    <div className="flex items-start gap-5">
+      <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-sm bg-primary/10 text-primary sm:h-14 sm:w-14">
+        {icon}
+      </div>
+
+      <div className="min-w-0">
+        <p className="text-xs font-semibold uppercase tracking-[0.2em] text-primary">{title}</p>
+
+        <p className="mt-2 break-words leading-7 text-muted-foreground">{value}</p>
+      </div>
+    </div>
+  );
+}
+
 function ContactSection() {
-  function InputField({
-    label,
-    placeholder,
-    type = "text",
-  }: {
-    label: string;
-    placeholder: string;
-    type?: string;
-  }) {
-    return (
-      <div>
-        <label className="mb-2 block text-xs font-semibold uppercase tracking-[0.2em] text-muted-foreground">
-          {label}
-        </label>
-
-        <input
-          type={type}
-          placeholder={placeholder}
-          className="h-14 w-full rounded-sm border border-input bg-background px-4 transition-all duration-300 focus:border-primary focus:outline-none"
-        />
-      </div>
-    );
-  }
-
-  function InfoCard({
-    icon,
-    title,
-    value,
-  }: {
-    icon: React.ReactNode;
-    title: string;
-    value: string;
-  }) {
-    return (
-      <div className="flex items-start gap-5">
-        <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-sm bg-primary/10 text-primary sm:h-14 sm:w-14">
-          {icon}
-        </div>
-
-        <div className="min-w-0">
-          <p className="text-xs font-semibold uppercase tracking-[0.2em] text-primary">{title}</p>
-
-          <p className="mt-2 break-words leading-7 text-muted-foreground">{value}</p>
-        </div>
-      </div>
-    );
-  }
   return (
     <section className="overflow-x-clip bg-background py-16 md:py-28">
       <div className="mx-auto grid max-w-7xl gap-12 px-6 lg:grid-cols-12 lg:gap-20">
@@ -195,60 +151,14 @@ function ContactSection() {
               Complete the form below and one of our legal experts will contact you shortly.
             </p>
 
-            <form className="mt-8 space-y-6 md:mt-10 md:space-y-8">
-              <div className="grid gap-6 md:grid-cols-2 md:gap-8">
-                <InputField label="Full Name" placeholder="John Doe" />
-
-                <InputField label="Email" placeholder="john@example.com" type="email" />
-              </div>
-
-              <div className="grid gap-6 md:grid-cols-2 md:gap-8">
-                <InputField label="Phone Number" placeholder="+91 98765 43210" />
-
-                <div>
-                  <label className="mb-2 block text-xs font-semibold uppercase tracking-[0.2em] text-muted-foreground">
-                    Practice Area
-                  </label>
-
-                  <select className="h-14 w-full rounded-sm border border-input bg-background px-4 transition-all focus:border-primary focus:outline-none">
-                    <option>Select Practice Area</option>
-
-                    <option>Civil Litigation</option>
-
-                    <option>Corporate Law</option>
-
-                    <option>Consumer Disputes</option>
-
-                    <option>Real Estate Law</option>
-
-                    <option>Intellectual Property</option>
-                  </select>
-                </div>
-              </div>
-
-              <div>
-                <label className="mb-2 block text-xs font-semibold uppercase tracking-[0.2em] text-muted-foreground">
-                  Message
-                </label>
-
-                <textarea
-                  rows={6}
-                  className="w-full rounded-sm border border-input bg-background px-4 py-4 leading-7 transition-all focus:border-primary focus:outline-none"
-                  placeholder="Briefly describe your legal matter..."
-                />
-              </div>
-
-              <button className="group inline-flex w-full items-center justify-center gap-4 rounded-sm bg-primary px-6 py-4 font-semibold uppercase tracking-[0.2em] text-primary-foreground transition-all hover:-translate-y-1 sm:w-auto sm:px-10">
-                Send Message
-                <ArrowRight size={18} className="transition-transform group-hover:translate-x-1" />
-              </button>
-            </form>
+            <ContactForm />
           </div>
         </motion.div>
       </div>
     </section>
   );
 }
+
 function ValuesSection() {
   const values = [
     {
@@ -298,10 +208,7 @@ function ValuesSection() {
               initial={{ opacity: 0, y: 60 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
-              transition={{
-                duration: 0.6,
-                delay: index * 0.15,
-              }}
+              transition={{ duration: 0.6, delay: index * 0.15 }}
               className="group rounded-sm border border-border bg-card p-6 transition-all duration-500 hover:-translate-y-2 hover:border-primary hover:shadow-2xl sm:p-10"
             >
               <div className="text-5xl font-display font-black text-primary/15 transition-all duration-500 group-hover:text-primary sm:text-6xl">

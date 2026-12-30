@@ -4,29 +4,10 @@ import { SiteFooter } from "@/components/SiteFooter";
 import Reveal from "@/components/Reveal";
 import { Stagger, StaggerItem } from "@/components/Stagger";
 import DisclaimerSection from "@/components/Disclaimer";
+import { seo } from "@/lib/seo";
 
 export const Route = createFileRoute("/practice/civil-litigation/builder-buyer-disputes")({
-  head: () => ({
-    meta: [
-      { title: "Builder Buyer Disputes — Civil Litigation | Practic Legal" },
-      {
-        name: "description",
-        content:
-          "Protecting homebuyers from delays in possession, construction defects, builder misconduct, contractual disputes, and unfair trade practices through effective legal representation and consumer rights enforcement",
-      },
-      {
-        property: "og:title",
-        content: "Builder Buyer Disputes — Civil Litigation | Practic Legal",
-      },
-      {
-        property: "og:description",
-        content:
-          "Protecting homebuyers from delays in possession, construction defects, builder misconduct, contractual disputes, and unfair trade practices through effective legal representation and consumer rights enforcement",
-      },
-      { property: "og:type", content: "article" },
-      { name: "twitter:card", content: "summary_large_image" },
-    ],
-  }),
+  head: () => seo("/practice/civil-litigation/builder-buyer-disputes"),
 
   component: CivilLitigationBuilderBuyerDisputesPage,
 });

@@ -4,29 +4,10 @@ import { SiteFooter } from "@/components/SiteFooter";
 import Reveal from "@/components/Reveal";
 import DisclaimerSection from "@/components/Disclaimer";
 import { Stagger, StaggerItem } from "@/components/Stagger";
+import { seo } from "@/lib/seo";
 
-export const Route = createFileRoute("/practice/criminal-matters/offences-aganist-property")({
-  head: () => ({
-    meta: [
-      { title: "Offences Aganist Property — Civil Litigation | Practic Legal" },
-      {
-        name: "description",
-        content:
-          "Property-related offences can have significant financial and legal consequences for individuals, businesses and institutions.",
-      },
-      {
-        property: "og:title",
-        content: "Offences Aganist Property — Civil Litigation | Practic Legal",
-      },
-      {
-        property: "og:description",
-        content:
-          "Property-related offences can have significant financial and legal consequences for individuals, businesses and institutions.",
-      },
-      { property: "og:type", content: "article" },
-      { name: "twitter:card", content: "summary_large_image" },
-    ],
-  }),
+export const Route = createFileRoute("/practice/criminal-matters/offences-against-property")({
+  head: () => seo("/practice/criminal-matters/offences-against-property"),
   component: RouteComponent,
 });
 
@@ -64,7 +45,7 @@ function RouteComponent() {
             </p>
 
             <h1 className="text-5xl md:text-7xl font-extrabold leading-tight">
-              Offences Aganist
+              Offences Against
               <br />
               Property
             </h1>
@@ -87,7 +68,7 @@ function RouteComponent() {
                 <p className="eyebrow">Overview</p>
 
                 <h2 className="section-title mt-3 text-3xl md:text-4xl">
-                  Offences Aganist Property
+                  Offences Against Property
                 </h2>
 
                 <span className="mt-4 block h-1 w-16 bg-primary" />

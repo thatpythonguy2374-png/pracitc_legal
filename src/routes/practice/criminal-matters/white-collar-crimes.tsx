@@ -4,29 +4,10 @@ import { SiteFooter } from "@/components/SiteFooter";
 import Reveal from "@/components/Reveal";
 import DisclaimerSection from "@/components/Disclaimer";
 import { Stagger, StaggerItem } from "@/components/Stagger";
+import { seo } from "@/lib/seo";
 
 export const Route = createFileRoute("/practice/criminal-matters/white-collar-crimes")({
-  head: () => ({
-    meta: [
-      { title: "White Collar Crimes — Civil Litigation | Practic Legal" },
-      {
-        name: "description",
-        content:
-          "White Collar Crimes are non-violent offences typically involving financial fraud, breach of trust, forgery, corporate misconduct and economic deception.",
-      },
-      {
-        property: "og:title",
-        content: "White Collar Crim — Civil Litigation | Practic Legal",
-      },
-      {
-        property: "og:description",
-        content:
-          "White Collar Crimes are non-violent offences typically involving financial fraud, breach of trust, forgery, corporate misconduct and economic deception.",
-      },
-      { property: "og:type", content: "article" },
-      { name: "twitter:card", content: "summary_large_image" },
-    ],
-  }),
+  head: () => seo("/practice/criminal-matters/white-collar-crimes"),
   component: RouteComponent,
 });
 

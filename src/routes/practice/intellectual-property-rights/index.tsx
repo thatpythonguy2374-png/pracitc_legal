@@ -1,26 +1,10 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
+import { seo } from "@/lib/seo";
 
 export const Route = createFileRoute("/practice/intellectual-property-rights/")({
-  head: () => ({
-    meta: [
-      { title: " Intellectual Property Rights — Practic Legal" },
-      {
-        name: "description",
-        content:
-          "Legal assistance in intellectual property matters, including trademark and copyright infringement, patent disputes, brand protection, intellectual property enforcement, and representation before relevant authorities and judicial forums.",
-      },
-      { property: "og:title", content: "Property Rights — Practic Legal" },
-      {
-        property: "og:description",
-        content:
-          "Legal assistance in intellectual property matters, including trademark and copyright infringement, patent disputes, brand protection, intellectual property enforcement, and representation before relevant authorities and judicial forums.",
-      },
-      { property: "og:type", content: "website" },
-      { name: "twitter:card", content: "summary_large_image" },
-    ],
-  }),
+  head: () => seo("/practice/intellectual-property-rights"),
   component: PropertyRightsPage,
 });
 

@@ -3,26 +3,10 @@ import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
 import Reveal from "@/components/Reveal";
 import DisclaimerSection from "@/components/Disclaimer";
+import { seo } from "@/lib/seo";
 
 export const Route = createFileRoute("/practice/civil-litigation/property-disputes")({
-  head: () => ({
-    meta: [
-      { title: "Property Disputes — Civil Litigation | Practic Legal" },
-      {
-        name: "description",
-        content:
-          "Turning decrees into results through attachment, sale, garnishee, and enforcement strategy.",
-      },
-      { property: "og:title", content: "Property Disputes — Civil Litigation | Practic Legal" },
-      {
-        property: "og:description",
-        content:
-          "Turning decrees into results through attachment, sale, garnishee, and enforcement strategy.",
-      },
-      { property: "og:type", content: "article" },
-      { name: "twitter:card", content: "summary_large_image" },
-    ],
-  }),
+  head: () => seo("/practice/civil-litigation/property-disputes"),
   component: CivilLitigationPropertyDisputesPage,
 });
 

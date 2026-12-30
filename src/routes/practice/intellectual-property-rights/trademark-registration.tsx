@@ -4,31 +4,12 @@ import { SiteFooter } from "@/components/SiteFooter";
 import Reveal from "@/components/Reveal";
 import { Stagger, StaggerItem } from "@/components/Stagger";
 import DisclaimerSection from "@/components/Disclaimer";
+import { seo } from "@/lib/seo";
 
 export const Route = createFileRoute(
   "/practice/intellectual-property-rights/trademark-registration",
 )({
-  head: () => ({
-    meta: [
-      { title: "Trademark Registration — Intellectual Property Rights | Practic Legal" },
-      {
-        name: "description",
-        content:
-          "A trademark is one of the most valuable assets of any business. It distinguishes your goods or services from those of others and helps build brand recognition, customer trust and commercial goodwill.",
-      },
-      {
-        property: "og:title",
-        content: "Trademark Registration — Intellectual Property Rights | Practic Legal",
-      },
-      {
-        property: "og:description",
-        content:
-          "A trademark is one of the most valuable assets of any business. It distinguishes your goods or services from those of others and helps build brand recognition, customer trust and commercial goodwill.",
-      },
-      { property: "og:type", content: "article" },
-      { name: "twitter:card", content: "summary_large_image" },
-    ],
-  }),
+  head: () => seo("/practice/intellectual-property-rights/trademark-registration"),
   component: PropertyRightsTenancyAndEvictionPage,
 });
 

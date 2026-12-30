@@ -4,29 +4,10 @@ import { SiteFooter } from "@/components/SiteFooter";
 import Reveal from "@/components/Reveal";
 import { Stagger, StaggerItem } from "@/components/Stagger";
 import DisclaimerSection from "@/components/Disclaimer";
+import { seo } from "@/lib/seo";
 
 export const Route = createFileRoute("/practice/civil-litigation/succession-certificate")({
-  head: () => ({
-    meta: [
-      { title: "Succession Certificate — Civil Litigation | Practic Legal" },
-      {
-        name: "description",
-        content:
-          "The death of a family member often leaves legal and financial matters that require immediate attention",
-      },
-      {
-        property: "og:title",
-        content: "Succession Certificate — Civil Litigation | Practic Legal",
-      },
-      {
-        property: "og:description",
-        content:
-          "The death of a family member often leaves legal and financial matters that require immediate attention",
-      },
-      { property: "og:type", content: "article" },
-      { name: "twitter:card", content: "summary_large_image" },
-    ],
-  }),
+  head: () => seo("/practice/civil-litigation/succession-certificate"),
   component: RouteComponent,
 });
 

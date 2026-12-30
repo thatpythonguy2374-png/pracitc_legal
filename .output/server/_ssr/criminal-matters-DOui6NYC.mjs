@@ -30,14 +30,14 @@ var topics = [
 		href: "/practice/criminal-matters/economic-offences"
 	},
 	{
-		title: "Offences Aganist The Human Body",
+		title: "Offences Against The Human Body",
 		summary: "Offences against the human body are among the most serious offences under criminal law, as they directly affect an individual’s life, physical integrity, personal liberty and dignity. ",
 		href: "/practice/criminal-matters/offences-against-the-human-body"
 	},
 	{
-		title: "Offences Aganist Property",
+		title: "Offences Against Property",
 		summary: "Property-related offences can have significant financial and legal consequences for individuals, businesses and institutions.",
-		href: "/practice/criminal-matters/offences-aganist-property"
+		href: "/practice/criminal-matters/offences-against-property"
 	},
 	{
 		title: "White Collar Crimes",

@@ -3,7 +3,7 @@ import { createPortal } from "react-dom";
 import { Link, useRouterState } from "@tanstack/react-router";
 import { ChevronDown, ChevronRight, Menu, X } from "lucide-react";
 import { practiceNav } from "@/lib/practice-nav";
-import logoHeader from "./public/logo-header.png";
+import logoHeader from "./public/logo-header.webp";
 
 /* Matches Tailwind's `lg` breakpoint. Below it, the hamburger menu is used. */
 const DESKTOP_QUERY = "(min-width: 1024px)";

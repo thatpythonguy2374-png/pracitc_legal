@@ -635,14 +635,14 @@ var Route$19 = createFileRoute("/practice/criminal-matters/bail-and-anticipatory
 var $$splitComponentImporter$18 = () => import("./crimes-against-women-BeBmZLXT.mjs");
 var Route$18 = createFileRoute("/practice/criminal-matters/crimes-against-women")({
 	head: () => ({ meta: [
-		{ title: "Crimes Aganist Women — Criminal Matters | Practic Legal" },
+		{ title: "Crimes Against Women — Criminal Matters | Practic Legal" },
 		{
 			name: "description",
 			content: "Legal assistance in crimes against women, including domestic violence, harassment, cruelty, dowry-related offences, and representation before trial and appellate courts."
 		},
 		{
 			property: "og:title",
-			content: "Crimes Aganist Women — Criminal Matters | Practic Legal"
+			content: "Crimes Against Women — Criminal Matters | Practic Legal"
 		},
 		{
 			property: "og:description",
@@ -743,14 +743,14 @@ var Route$15 = createFileRoute("/practice/criminal-matters/economic-offences")({
 var $$splitComponentImporter$14 = () => import("./offences-against-the-human-body-D5vmMYWe.mjs");
 var Route$14 = createFileRoute("/practice/criminal-matters/offences-against-the-human-body")({
 	head: () => ({ meta: [
-		{ title: "Offences Aganist The Human Body — Criminal Matters | Practic Legal" },
+		{ title: "Offences Against The Human Body — Criminal Matters | Practic Legal" },
 		{
 			name: "description",
 			content: "Offences against the human body are among the most serious offences under criminal law, as they directly affect an individual’s life, physical integrity, personal liberty and dignity. "
 		},
 		{
 			property: "og:title",
-			content: "Offences Aganist The Human Body — Criminal Matters | Practic Legal"
+			content: "Offences Against The Human Body — Criminal Matters | Practic Legal"
 		},
 		{
 			property: "og:description",
@@ -767,17 +767,17 @@ var Route$14 = createFileRoute("/practice/criminal-matters/offences-against-the-
 	] }),
 	component: lazyRouteComponent($$splitComponentImporter$14, "component")
 });
-var $$splitComponentImporter$13 = () => import("./offences-aganist-property-rJwmyfM4.mjs");
-var Route$13 = createFileRoute("/practice/criminal-matters/offences-aganist-property")({
+var $$splitComponentImporter$13 = () => import("./offences-against-property-rJwmyfM4.mjs");
+var Route$13 = createFileRoute("/practice/criminal-matters/offences-against-property")({
 	head: () => ({ meta: [
-		{ title: "Offences Aganist Property — Civil Litigation | Practic Legal" },
+		{ title: "Offences Against Property — Civil Litigation | Practic Legal" },
 		{
 			name: "description",
 			content: "Property-related offences can have significant financial and legal consequences for individuals, businesses and institutions."
 		},
 		{
 			property: "og:title",
-			content: "Offences Aganist Property — Civil Litigation | Practic Legal"
+			content: "Offences Against Property — Civil Litigation | Practic Legal"
 		},
 		{
 			property: "og:description",
@@ -1250,9 +1250,9 @@ var PracticeCriminalMattersOffencesAgainstTheHumanBodyRoute = Route$14.update({
 	path: "/practice/criminal-matters/offences-against-the-human-body",
 	getParentRoute: () => Route$35
 });
-var PracticeCriminalMattersOffencesAganistPropertyRoute = Route$13.update({
-	id: "/practice/criminal-matters/offences-aganist-property",
-	path: "/practice/criminal-matters/offences-aganist-property",
+var PracticeCriminalMattersOffencesAgainstPropertyRoute = Route$13.update({
+	id: "/practice/criminal-matters/offences-against-property",
+	path: "/practice/criminal-matters/offences-against-property",
 	getParentRoute: () => Route$35
 });
 var PracticeCriminalMattersWhiteCollarCrimesRoute = Route$12.update({
@@ -1305,7 +1305,7 @@ var rootRouteChildren = {
 	PracticeCriminalMattersCyberCrimesLegalRepresentationRoute,
 	PracticeCriminalMattersEconomicOffencesRoute,
 	PracticeCriminalMattersOffencesAgainstTheHumanBodyRoute,
-	PracticeCriminalMattersOffencesAganistPropertyRoute,
+	PracticeCriminalMattersOffencesAgainstPropertyRoute,
 	PracticeCriminalMattersWhiteCollarCrimesRoute,
 	PracticeIntellectualPropertyRightsIntellectualPropertyRoute,
 	PracticeIntellectualPropertyRightsPatentRegistrationRoute,

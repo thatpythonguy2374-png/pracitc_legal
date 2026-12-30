@@ -4,29 +4,10 @@ import { SiteFooter } from "@/components/SiteFooter";
 import Reveal from "@/components/Reveal";
 import { Stagger, StaggerItem } from "@/components/Stagger";
 import DisclaimerSection from "@/components/Disclaimer";
+import { seo } from "@/lib/seo";
 
 export const Route = createFileRoute("/practice/intellectual-property-rights/patent-registration")({
-  head: () => ({
-    meta: [
-      { title: "Patent Registration — Intellectual Property Rights | Practic Legal" },
-      {
-        name: "description",
-        content:
-          "Innovation is a valuable business asset. Whether you are an inventor, entrepreneur, startup, researcher or company, protecting your invention is essential to preserving your competitive advantage.",
-      },
-      {
-        property: "og:title",
-        content: "Patent Registration — Intellectual Property Rights | Practic Legal",
-      },
-      {
-        property: "og:description",
-        content:
-          "Innovation is a valuable business asset. Whether you are an inventor, entrepreneur, startup, researcher or company, protecting your invention is essential to preserving your competitive advantage.",
-      },
-      { property: "og:type", content: "article" },
-      { name: "twitter:card", content: "summary_large_image" },
-    ],
-  }),
+  head: () => seo("/practice/intellectual-property-rights/patent-registration"),
   component: PropertyRightsPartitionSuitsPage,
 });
 

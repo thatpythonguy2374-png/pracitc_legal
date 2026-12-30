@@ -33,7 +33,7 @@ function RouteComponent() {
 								/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("h1", {
 									className: "text-5xl md:text-7xl font-extrabold leading-tight",
 									children: [
-										"Offences Aganist",
+										"Offences Against",
 										/* @__PURE__ */ (0, import_jsx_runtime.jsx)("br", {}),
 										"The Human Body"
 									]
@@ -63,7 +63,7 @@ function RouteComponent() {
 								}),
 								/* @__PURE__ */ (0, import_jsx_runtime.jsx)("h2", {
 									className: "section-title mt-3 text-3xl md:text-4xl",
-									children: "Offences Aganist The Human Body"
+									children: "Offences Against The Human Body"
 								}),
 								/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { className: "mt-4 block h-1 w-16 bg-primary" })
 							] })

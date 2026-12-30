@@ -4,29 +4,10 @@ import { SiteFooter } from "@/components/SiteFooter";
 import Reveal from "@/components/Reveal";
 import DisclaimerSection from "@/components/Disclaimer";
 import { Stagger, StaggerItem } from "@/components/Stagger";
+import { seo } from "@/lib/seo";
 
 export const Route = createFileRoute("/practice/matrimonial-matters/divorce-and-mutual-consent")({
-  head: () => ({
-    meta: [
-      { title: "Divorce & Mutual Consent — Matrimonial Matters | Practic Legal" },
-      {
-        name: "description",
-        content:
-          "Contested and mutual-consent divorce petitions handled with discretion and a focus on settlement.",
-      },
-      {
-        property: "og:title",
-        content: "Divorce & Mutual Consent — Matrimonial Matters | Practic Legal",
-      },
-      {
-        property: "og:description",
-        content:
-          "Contested and mutual-consent divorce petitions handled with discretion and a focus on settlement.",
-      },
-      { property: "og:type", content: "article" },
-      { name: "twitter:card", content: "summary_large_image" },
-    ],
-  }),
+  head: () => seo("/practice/matrimonial-matters/divorce-and-mutual-consent"),
   component: MatrimonialMattersDivorceAndMutualConsentPage,
 });
 

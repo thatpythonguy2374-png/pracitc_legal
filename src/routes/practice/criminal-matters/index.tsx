@@ -1,26 +1,10 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
+import { seo } from "@/lib/seo";
 
 export const Route = createFileRoute("/practice/criminal-matters/")({
-  head: () => ({
-    meta: [
-      { title: "Criminal Matters — Practic Legal" },
-      {
-        name: "description",
-        content:
-          "Sensitive, discreet counsel on divorce, maintenance, custody, and protection from domestic violence.",
-      },
-      { property: "og:title", content: "Criminal Matters — Practic Legal" },
-      {
-        property: "og:description",
-        content:
-          "Sensitive, discreet counsel on divorce, maintenance, custody, and protection from domestic violence.",
-      },
-      { property: "og:type", content: "website" },
-      { name: "twitter:card", content: "summary_large_image" },
-    ],
-  }),
+  head: () => seo("/practice/criminal-matters"),
   component: MatrimonialMattersPage,
 });
 
@@ -57,16 +41,16 @@ const topics = [
     href: "/practice/criminal-matters/economic-offences",
   },
   {
-    title: "Offences Aganist The Human Body",
+    title: "Offences Against The Human Body",
     summary:
       "Offences against the human body are among the most serious offences under criminal law, as they directly affect an individual’s life, physical integrity, personal liberty and dignity. ",
     href: "/practice/criminal-matters/offences-against-the-human-body",
   },
   {
-    title: "Offences Aganist Property",
+    title: "Offences Against Property",
     summary:
       "Property-related offences can have significant financial and legal consequences for individuals, businesses and institutions.",
-    href: "/practice/criminal-matters/offences-aganist-property",
+    href: "/practice/criminal-matters/offences-against-property",
   },
   {
     title: "White Collar Crimes",

@@ -2,24 +2,10 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
 import { practiceNav } from "@/lib/practice-nav";
+import { seo } from "@/lib/seo";
 
 export const Route = createFileRoute("/")({
-  head: () => ({
-    meta: [
-      { title: "Practic Legal — Full-Service Law Firm" },
-      {
-        name: "description",
-        content:
-          "Practic Legal is a full-service law firm delivering strategic legal counsel across corporate, finance, disputes, and ESG practice areas.",
-      },
-      { property: "og:title", content: "Practic Legal — Full-Service Law Firm" },
-      {
-        property: "og:description",
-        content:
-          "Strategic legal counsel across corporate, finance, disputes, and ESG practice areas.",
-      },
-    ],
-  }),
+  head: () => seo("/"),
   component: Home,
 });
 

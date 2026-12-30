@@ -63,7 +63,7 @@ function RouteComponent() {
 								}),
 								/* @__PURE__ */ (0, import_jsx_runtime.jsx)("h2", {
 									className: "section-title mt-3 text-3xl md:text-4xl",
-									children: "Offences Aganist Property"
+									children: "Offences Against Property"
 								}),
 								/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { className: "mt-4 block h-1 w-16 bg-primary" })
 							] })

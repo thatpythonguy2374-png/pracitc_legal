@@ -4,28 +4,12 @@ import { SiteFooter } from "@/components/SiteFooter";
 import Reveal from "@/components/Reveal";
 import { Stagger, StaggerItem } from "@/components/Stagger";
 import DisclaimerSection from "@/components/Disclaimer";
+import { seo } from "@/lib/seo";
 
 export const Route = createFileRoute(
   "/practice/criminal-matters/cyber-crimes-legal-representation",
 )({
-  head: () => ({
-    meta: [
-      { title: "Cyber Crimes — Criminal Matters | Practic Legal" },
-      {
-        name: "description",
-        content:
-          "Legal assistance and representation in cyber crime matters, including online offences, cyber fraud, hacking, identity theft, and other technology-related crimes before competent authorities and courts.",
-      },
-      { property: "og:title", content: "Cyber Crimes — Criminal Matters | Practic Legal" },
-      {
-        property: "og:description",
-        content:
-          "Legal assistance and representation in cyber crime matters, including online offences, cyber fraud, hacking, identity theft, and other technology-related crimes before competent authorities and courts.",
-      },
-      { property: "og:type", content: "article" },
-      { name: "twitter:card", content: "summary_large_image" },
-    ],
-  }),
+  head: () => seo("/practice/criminal-matters/cyber-crimes-legal-representation"),
   component: RouteComponent,
 });
 

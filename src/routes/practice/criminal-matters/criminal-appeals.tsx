@@ -4,26 +4,10 @@ import { SiteFooter } from "@/components/SiteFooter";
 import Reveal from "@/components/Reveal";
 import DisclaimerSection from "@/components/Disclaimer";
 import { Stagger, StaggerItem } from "@/components/Stagger";
+import { seo } from "@/lib/seo";
 
 export const Route = createFileRoute("/practice/criminal-matters/criminal-appeals")({
-  head: () => ({
-    meta: [
-      { title: "Criminal Appeals — Civil Litigation | Practic Legal" },
-      {
-        name: "description",
-        content:
-          " A judgment of a criminal court does not entail end of legal proceedings rather the law provides various appellate and revisional remedies to challenge convictions,",
-      },
-      { property: "og:title", content: "Criminal Appeals — Civil Litigation | Practic Legal" },
-      {
-        property: "og:description",
-        content:
-          " A judgment of a criminal court does not entail end of legal proceedings rather the law provides various appellate and revisional remedies to challenge convictions.",
-      },
-      { property: "og:type", content: "article" },
-      { name: "twitter:card", content: "summary_large_image" },
-    ],
-  }),
+  head: () => seo("/practice/criminal-matters/criminal-appeals"),
   component: RouteComponent,
 });
 

@@ -4,29 +4,10 @@ import { SiteFooter } from "@/components/SiteFooter";
 import Reveal from "@/components/Reveal";
 import { Stagger, StaggerItem } from "@/components/Stagger";
 import DisclaimerSection from "@/components/Disclaimer";
+import { seo } from "@/lib/seo";
 
 export const Route = createFileRoute("/practice/matrimonial-matters/nullity-of-marriage")({
-  head: () => ({
-    meta: [
-      { title: "Nullity Of Marriage — Matrimonial Matters | Practic Legal" },
-      {
-        name: "description",
-        content:
-          "Nullity of marriage, or annulment, is a legal declaration by a court stating that a marriage never legally existed.",
-      },
-      {
-        property: "og:title",
-        content: "Nullity Of Marriage — Matrimonial Matters | Practic Legal",
-      },
-      {
-        property: "og:description",
-        content:
-          "Nullity of marriage, or annulment, is a legal declaration by a court stating that a marriage never legally existed.",
-      },
-      { property: "og:type", content: "article" },
-      { name: "twitter:card", content: "summary_large_image" },
-    ],
-  }),
+  head: () => seo("/practice/matrimonial-matters/nullity-of-marriage"),
   component: MatrimonialMattersNullityOfMarriage,
 });
 

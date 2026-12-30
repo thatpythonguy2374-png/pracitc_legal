@@ -4,26 +4,10 @@ import { SiteFooter } from "@/components/SiteFooter";
 import Reveal from "@/components/Reveal";
 import { Stagger, StaggerItem } from "@/components/Stagger";
 import DisclaimerSection from "@/components/Disclaimer";
+import { seo } from "@/lib/seo";
 
 export const Route = createFileRoute("/practice/civil-litigation/rwa-election-matters")({
-  head: () => ({
-    meta: [
-      { title: "RWA Election Matters — Civil Litigation | Practic Legal" },
-      {
-        name: "description",
-        content:
-          "Turning decrees into results through attachment, sale, garnishee, and enforcement strategy.",
-      },
-      { property: "og:title", content: "RWA Election Matters — Civil Litigation | Practic Legal" },
-      {
-        property: "og:description",
-        content:
-          "Turning decrees into results through attachment, sale, garnishee, and enforcement strategy.",
-      },
-      { property: "og:type", content: "article" },
-      { name: "twitter:card", content: "summary_large_image" },
-    ],
-  }),
+  head: () => seo("/practice/civil-litigation/rwa-election-matters"),
   component: CivilLitigationRwaElectionMatters,
 });
 

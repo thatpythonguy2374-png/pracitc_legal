@@ -4,26 +4,10 @@ import { SiteFooter } from "@/components/SiteFooter";
 import Reveal from "@/components/Reveal";
 import DisclaimerSection from "@/components/Disclaimer";
 import { Stagger, StaggerItem } from "@/components/Stagger";
+import { seo } from "@/lib/seo";
 
 export const Route = createFileRoute("/practice/civil-litigation/probate-of-will")({
-  head: () => ({
-    meta: [
-      { title: "Probate of Will — Civil Litigation | Practic Legal" },
-      {
-        name: "description",
-        content:
-          "Turning decrees into results through attachment, sale, garnishee, and enforcement strategy.",
-      },
-      { property: "og:title", content: "Probate of Will — Civil Litigation | Practic Legal" },
-      {
-        property: "og:description",
-        content:
-          "Turning decrees into results through attachment, sale, garnishee, and enforcement strategy.",
-      },
-      { property: "og:type", content: "article" },
-      { name: "twitter:card", content: "summary_large_image" },
-    ],
-  }),
+  head: () => seo("/practice/civil-litigation/probate-of-will"),
   component: CivilLitigationProbateOfWillPage,
 });
 

@@ -4,29 +4,10 @@ import { SiteFooter } from "@/components/SiteFooter";
 import Reveal from "@/components/Reveal";
 import DisclaimerSection from "@/components/Disclaimer";
 import { Stagger, StaggerItem } from "@/components/Stagger";
+import { seo } from "@/lib/seo";
 
 export const Route = createFileRoute("/practice/ni-act/")({
-  head: () => ({
-    meta: [
-      { title: "Negotiable Instruments Act — Negotiable Instruments Act | Practic Legal" },
-      {
-        name: "description",
-        content:
-          "A cheque is one of the most widely accepted modes of payment in commercial and personal transactions.",
-      },
-      {
-        property: "og:title",
-        content: "Negotiable Instruments Act — Negotiable Instruments Act | Practic Legal",
-      },
-      {
-        property: "og:description",
-        content:
-          "A cheque is one of the most widely accepted modes of payment in commercial and personal transactions.",
-      },
-      { property: "og:type", content: "article" },
-      { name: "twitter:card", content: "summary_large_image" },
-    ],
-  }),
+  head: () => seo("/practice/ni-act"),
   component: RouteComponent,
 });
 

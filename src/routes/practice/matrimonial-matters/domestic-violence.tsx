@@ -4,26 +4,10 @@ import { SiteFooter } from "@/components/SiteFooter";
 import Reveal from "@/components/Reveal";
 import { Stagger, StaggerItem } from "@/components/Stagger";
 import DisclaimerSection from "@/components/Disclaimer";
+import { seo } from "@/lib/seo";
 
 export const Route = createFileRoute("/practice/matrimonial-matters/domestic-violence")({
-  head: () => ({
-    meta: [
-      { title: "Domestic Violence — Matrimonial Matters | Practic Legal" },
-      {
-        name: "description",
-        content:
-          "Protection, residence, and monetary relief under the Protection of Women from Domestic Violence Act.",
-      },
-      { property: "og:title", content: "Domestic Violence — Matrimonial Matters | Practic Legal" },
-      {
-        property: "og:description",
-        content:
-          "Protection, residence, and monetary relief under the Protection of Women from Domestic Violence Act.",
-      },
-      { property: "og:type", content: "article" },
-      { name: "twitter:card", content: "summary_large_image" },
-    ],
-  }),
+  head: () => seo("/practice/matrimonial-matters/domestic-violence"),
   component: MatrimonialMattersDomesticViolencePage,
 });
 

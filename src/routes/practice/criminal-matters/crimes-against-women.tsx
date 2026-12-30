@@ -3,26 +3,10 @@ import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
 import Reveal from "@/components/Reveal";
 import DisclaimerSection from "@/components/Disclaimer";
+import { seo } from "@/lib/seo";
 
 export const Route = createFileRoute("/practice/criminal-matters/crimes-against-women")({
-  head: () => ({
-    meta: [
-      { title: "Crimes Aganist Women — Criminal Matters | Practic Legal" },
-      {
-        name: "description",
-        content:
-          "Legal assistance in crimes against women, including domestic violence, harassment, cruelty, dowry-related offences, and representation before trial and appellate courts.",
-      },
-      { property: "og:title", content: "Crimes Aganist Women — Criminal Matters | Practic Legal" },
-      {
-        property: "og:description",
-        content:
-          "Legal assistance in crimes against women, including domestic violence, harassment, cruelty, dowry-related offences, and representation before trial and appellate courts.",
-      },
-      { property: "og:type", content: "article" },
-      { name: "twitter:card", content: "summary_large_image" },
-    ],
-  }),
+  head: () => seo("/practice/criminal-matters/crimes-against-women"),
   component: RouteComponent,
 });
 
@@ -62,7 +46,7 @@ function RouteComponent() {
             <h1 className="text-5xl md:text-7xl font-extrabold leading-tight">
               Crimes
               <br />
-              Aganist Women
+              Against Women
             </h1>
 
             <div className="w-20 h-[2px] bg-orange-400 my-6" />
@@ -82,7 +66,7 @@ function RouteComponent() {
               <Reveal>
                 <p className="eyebrow">Overview</p>
 
-                <h2 className="section-title mt-3 text-3xl md:text-4xl">Crimes Aganist Women</h2>
+                <h2 className="section-title mt-3 text-3xl md:text-4xl">Crimes Against Women</h2>
 
                 <span className="mt-4 block h-1 w-16 bg-primary" />
               </Reveal>

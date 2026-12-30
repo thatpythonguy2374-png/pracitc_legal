@@ -1,26 +1,9 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
-
+import { seo } from "@/lib/seo";
 export const Route = createFileRoute("/practice/civil-litigation/")({
-  head: () => ({
-    meta: [
-      { title: "Civil Litigation — Practic Legal" },
-      {
-        name: "description",
-        content:
-          "Representation before trial courts, tribunals, and appellate forums in civil and commercial disputes.",
-      },
-      { property: "og:title", content: "Civil Litigation — Practic Legal" },
-      {
-        property: "og:description",
-        content:
-          "Representation before trial courts, tribunals, and appellate forums in civil and commercial disputes.",
-      },
-      { property: "og:type", content: "website" },
-      { name: "twitter:card", content: "summary_large_image" },
-    ],
-  }),
+  head: () => seo("/practice/civil-litigation"),
   component: CivilLitigationPage,
 });
 

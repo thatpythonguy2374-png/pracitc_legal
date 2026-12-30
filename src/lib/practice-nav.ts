@@ -147,9 +147,9 @@ export const practiceNav: NavArea[] = [
         href: "/practice/criminal-matters/offences-against-the-human-body",
       },
       {
-        slug: "offences-aganist-property",
-        title: "Offences Aganist Property",
-        href: "/practice/criminal-matters/offences-aganist-property",
+        slug: "offences-against-property",
+        title: "Offences Against Property",
+        href: "/practice/criminal-matters/offences-against-property",
       },
       {
         slug: "criminal-appeals",

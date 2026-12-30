@@ -2,7 +2,7 @@ import { n as require_jsx_runtime } from "../_libs/react+tanstack__react-query.m
 import { n as SiteHeader, t as SiteFooter } from "./SiteFooter-AHBQpf-W.mjs";
 import { n as Reveal, t as DisclaimerSection } from "./Disclaimer-CkVaAqaR.mjs";
 import { n as StaggerItem, t as Stagger } from "./Stagger-DGnw4umL.mjs";
-//#region node_modules/.nitro/vite/services/ssr/assets/offences-aganist-property-rJwmyfM4.js
+//#region node_modules/.nitro/vite/services/ssr/assets/offences-against-property-rJwmyfM4.js
 var import_jsx_runtime = require_jsx_runtime();
 function RouteComponent() {
 	return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
@@ -33,7 +33,7 @@ function RouteComponent() {
 								/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("h1", {
 									className: "text-5xl md:text-7xl font-extrabold leading-tight",
 									children: [
-										"Offences Aganist",
+										"Offences Against",
 										/* @__PURE__ */ (0, import_jsx_runtime.jsx)("br", {}),
 										"Property"
 									]
@@ -63,7 +63,7 @@ function RouteComponent() {
 								}),
 								/* @__PURE__ */ (0, import_jsx_runtime.jsx)("h2", {
 									className: "section-title mt-3 text-3xl md:text-4xl",
-									children: "Offences Aganist Property"
+									children: "Offences Against Property"
 								}),
 								/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { className: "mt-4 block h-1 w-16 bg-primary" })
 							] })

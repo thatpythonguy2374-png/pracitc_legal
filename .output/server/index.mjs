@@ -240,12 +240,12 @@ var public_assets_data_default = {
 		"size": 9439,
 		"path": "../public/assets/ni-act-B2f9ccRO.js"
 	},
-	"/assets/offences-aganist-property-Dq5dVQnb.js": {
+	"/assets/offences-against-property-Dq5dVQnb.js": {
 		"type": "text/javascript; charset=utf-8",
 		"etag": "\"21b7-zlbr1loKeAcTKNDjXgvZBRvmmOM\"",
 		"mtime": "2026-11-01T07:05:45.293Z",
 		"size": 8631,
-		"path": "../public/assets/offences-aganist-property-Dq5dVQnb.js"
+		"path": "../public/assets/offences-against-property-Dq5dVQnb.js"
 	},
 	"/assets/patent-registration-BSfZ8Ixz.js": {
 		"type": "text/javascript; charset=utf-8",

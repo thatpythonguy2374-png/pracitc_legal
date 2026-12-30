@@ -35,7 +35,7 @@ function RouteComponent() {
 									children: [
 										"Crimes",
 										/* @__PURE__ */ (0, import_jsx_runtime.jsx)("br", {}),
-										"Aganist Women"
+										"Against Women"
 									]
 								}),
 								/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", { className: "w-20 h-[2px] bg-orange-400 my-6" }),
@@ -63,7 +63,7 @@ function RouteComponent() {
 								}),
 								/* @__PURE__ */ (0, import_jsx_runtime.jsx)("h2", {
 									className: "section-title mt-3 text-3xl md:text-4xl",
-									children: "Crimes Aganist Women"
+									children: "Crimes Against Women"
 								}),
 								/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { className: "mt-4 block h-1 w-16 bg-primary" })
 							] })

@@ -4,29 +4,10 @@ import { SiteFooter } from "@/components/SiteFooter";
 import Reveal from "@/components/Reveal";
 import DisclaimerSection from "@/components/Disclaimer";
 import { Stagger, StaggerItem } from "@/components/Stagger";
+import { seo } from "@/lib/seo";
 
 export const Route = createFileRoute("/practice/criminal-matters/economic-offences")({
-  head: () => ({
-    meta: [
-      { title: "Economic Offences — Civil Litigation | Practic Legal" },
-      {
-        name: "description",
-        content:
-          "Economic offences involve financial misconduct, fraud, misappropriation of funds and violations of laws governing commercial and financial transactions.",
-      },
-      {
-        property: "og:title",
-        content: "Economic Offences — Civil Litigation | Practic Legal",
-      },
-      {
-        property: "og:description",
-        content:
-          "Economic offences involve financial misconduct, fraud, misappropriation of funds and violations of laws governing commercial and financial transactions.",
-      },
-      { property: "og:type", content: "article" },
-      { name: "twitter:card", content: "summary_large_image" },
-    ],
-  }),
+  head: () => seo("/practice/criminal-matters/economic-offences"),
   component: RouteComponent,
 });
 
@@ -87,7 +68,7 @@ function RouteComponent() {
                 <p className="eyebrow">Overview</p>
 
                 <h2 className="section-title mt-3 text-3xl md:text-4xl">
-                  Offences Aganist Property
+                  Offences Against Property
                 </h2>
 
                 <span className="mt-4 block h-1 w-16 bg-primary" />

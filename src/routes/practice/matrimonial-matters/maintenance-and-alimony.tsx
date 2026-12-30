@@ -4,29 +4,10 @@ import { SiteFooter } from "@/components/SiteFooter";
 import Reveal from "@/components/Reveal";
 import { Stagger, StaggerItem } from "@/components/Stagger";
 import DisclaimerSection from "@/components/Disclaimer";
+import { seo } from "@/lib/seo";
 
 export const Route = createFileRoute("/practice/matrimonial-matters/maintenance-and-alimony")({
-  head: () => ({
-    meta: [
-      { title: "Maintenance & Alimony — Matrimonial Matters | Practic Legal" },
-      {
-        name: "description",
-        content:
-          "Claims and defences for interim maintenance, permanent alimony, and enforcement of maintenance orders.",
-      },
-      {
-        property: "og:title",
-        content: "Maintenance & Alimony — Matrimonial Matters | Practic Legal",
-      },
-      {
-        property: "og:description",
-        content:
-          "Claims and defences for interim maintenance, permanent alimony, and enforcement of maintenance orders.",
-      },
-      { property: "og:type", content: "article" },
-      { name: "twitter:card", content: "summary_large_image" },
-    ],
-  }),
+  head: () => seo("/practice/matrimonial-matters/maintenance-and-alimony"),
   component: MatrimonialMattersMaintenanceAndAlimonyPage,
 });
 
