@@ -1,6 +1,6 @@
 import nodeHTTP from "node:http";
 import { PassThrough, Readable } from "node:stream";
-import { pipeline } from "node:stream/promises";
+import { pipeline as pipeline$1 } from "node:stream/promises";
 import nodeHTTPS from "node:https";
 import nodeHTTP2 from "node:http2";
 //#region node_modules/srvx/dist/_chunks/_url.mjs
@@ -407,7 +407,7 @@ function pipeBody(stream, nodeRes, status, statusText, headers) {
 				return resolve();
 			}
 			writeHead(nodeRes, status, statusText, headers);
-			pipeline(stream, nodeRes).catch(() => {}).then(() => resolve());
+			pipeline$1(stream, nodeRes).catch(() => {}).then(() => resolve());
 		}
 		stream.once("error", onEarlyError);
 		stream.once("readable", onReadable);

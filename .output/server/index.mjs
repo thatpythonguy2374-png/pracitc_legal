@@ -23,327 +23,348 @@ var headers = ((m) => function headersRouteRule(event) {
 //#endregion
 //#region #nitro/virtual/public-assets-data
 var public_assets_data_default = {
-	"/assets/about-D5ElZzUs.js": {
+	"/assets/about-BF4yTakG.js": {
 		"type": "text/javascript; charset=utf-8",
-		"etag": "\"2149-IdZZMhptZ3jO4b2tlTpx+3pWVto\"",
-		"mtime": "2026-11-01T07:05:45.284Z",
-		"size": 8521,
-		"path": "../public/assets/about-D5ElZzUs.js"
+		"etag": "\"3afe-4bLqSA0LIxBIsMX1kefv3BhrJUI\"",
+		"mtime": "2026-12-30T08:22:28.169Z",
+		"size": 15102,
+		"path": "../public/assets/about-BF4yTakG.js"
 	},
-	"/assets/bail-and-anticipatory-B9-IH3a4.js": {
+	"/assets/apple-touch-icon-CBmZ8rDg.png": {
+		"type": "image/png",
+		"etag": "\"3b79-9RHYZhLkZVTs2ef0ldHDmwA2Gug\"",
+		"mtime": "2026-12-30T08:22:28.188Z",
+		"size": 15225,
+		"path": "../public/assets/apple-touch-icon-CBmZ8rDg.png"
+	},
+	"/assets/bail-and-anticipatory-Q1WKT9iW.js": {
 		"type": "text/javascript; charset=utf-8",
-		"etag": "\"277e-3OLkrGTS8xFivQldBdUU/6K8qj0\"",
-		"mtime": "2026-11-01T07:05:45.284Z",
-		"size": 10110,
-		"path": "../public/assets/bail-and-anticipatory-B9-IH3a4.js"
+		"etag": "\"279c-Z2cFmvW7ZYWOryO3XhBN9tJcvWY\"",
+		"mtime": "2026-12-30T08:22:28.169Z",
+		"size": 10140,
+		"path": "../public/assets/bail-and-anticipatory-Q1WKT9iW.js"
 	},
-	"/assets/builder-buyer-disputes-Du6kYHGE.js": {
+	"/assets/builder-buyer-disputes-B3PtxTLH.js": {
 		"type": "text/javascript; charset=utf-8",
-		"etag": "\"239c-L+KE5ElOB0ZZu3HkJ3qxPEzRYAo\"",
-		"mtime": "2026-11-01T07:05:45.285Z",
-		"size": 9116,
-		"path": "../public/assets/builder-buyer-disputes-Du6kYHGE.js"
+		"etag": "\"23bf-p5OUzNKFBj8nMWI02D4YqO1tBxg\"",
+		"mtime": "2026-12-30T08:22:28.169Z",
+		"size": 9151,
+		"path": "../public/assets/builder-buyer-disputes-B3PtxTLH.js"
 	},
-	"/assets/child-custody-BuKKHMuF.js": {
+	"/assets/civil-litigation-BJIaDJMT.js": {
 		"type": "text/javascript; charset=utf-8",
-		"etag": "\"27bb-E+cTiOk7k43II5XRDKa/RwkT0UQ\"",
-		"mtime": "2026-11-01T07:05:45.285Z",
-		"size": 10171,
-		"path": "../public/assets/child-custody-BuKKHMuF.js"
+		"etag": "\"1042-vjZ10nv9ej3fjUEwQ59iDEzxfog\"",
+		"mtime": "2026-12-30T08:22:28.169Z",
+		"size": 4162,
+		"path": "../public/assets/civil-litigation-BJIaDJMT.js"
 	},
-	"/assets/civil-litigation-DMs9AxUB.js": {
+	"/assets/child-custody-ByJohj8x.js": {
 		"type": "text/javascript; charset=utf-8",
-		"etag": "\"1041-tCSRhXeTHBLaKktrj5fJndm+k0k\"",
-		"mtime": "2026-11-01T07:05:45.285Z",
-		"size": 4161,
-		"path": "../public/assets/civil-litigation-DMs9AxUB.js"
+		"etag": "\"27de-QrUgOzc4h6a9ZnB8mUx7oYxemIU\"",
+		"mtime": "2026-12-30T08:22:28.169Z",
+		"size": 10206,
+		"path": "../public/assets/child-custody-ByJohj8x.js"
 	},
-	"/assets/bootstrap-icons-mSm7cUeB.woff2": {
-		"type": "font/woff2",
-		"etag": "\"20b9c-tEH8/5OeJPoJBqN7d4h4i5/du2g\"",
-		"mtime": "2026-11-01T07:05:45.298Z",
-		"size": 134044,
-		"path": "../public/assets/bootstrap-icons-mSm7cUeB.woff2"
-	},
-	"/assets/contact-CFAaqqZP.js": {
+	"/assets/contact-QHfKy3Zm.js": {
 		"type": "text/javascript; charset=utf-8",
-		"etag": "\"2510-vNjVVHIDZtCu4hBsseP0YoFrdR8\"",
-		"mtime": "2026-11-01T07:05:45.286Z",
-		"size": 9488,
-		"path": "../public/assets/contact-CFAaqqZP.js"
+		"etag": "\"3888-XVgVBBlaM0ydJV8wAWb3FMjXFIQ\"",
+		"mtime": "2026-12-30T08:22:28.169Z",
+		"size": 14472,
+		"path": "../public/assets/contact-QHfKy3Zm.js"
 	},
-	"/assets/crimes-against-women-ChG50PPC.js": {
+	"/assets/criminal-appeals-G4Z7kzYk.js": {
 		"type": "text/javascript; charset=utf-8",
-		"etag": "\"27d5-oE6fbproWpvPypvfpyzWhaCDqxo\"",
-		"mtime": "2026-11-01T07:05:45.286Z",
-		"size": 10197,
-		"path": "../public/assets/crimes-against-women-ChG50PPC.js"
+		"etag": "\"1b35-vPl4Hq6AXswYpU8Pj0r9xbZK0qw\"",
+		"mtime": "2026-12-30T08:22:28.179Z",
+		"size": 6965,
+		"path": "../public/assets/criminal-appeals-G4Z7kzYk.js"
 	},
 	"/assets/bootstrap-icons-BeopsB42.woff": {
 		"type": "font/woff",
 		"etag": "\"2c040-diAQx5tKBeETH8j7Oxrv8yTYAz8\"",
-		"mtime": "2026-11-01T07:05:45.298Z",
+		"mtime": "2026-12-30T08:22:28.189Z",
 		"size": 180288,
 		"path": "../public/assets/bootstrap-icons-BeopsB42.woff"
 	},
-	"/assets/criminal-appeals-BjpTNDOx.js": {
+	"/assets/crimes-against-women-Du_NxJhQ.js": {
 		"type": "text/javascript; charset=utf-8",
-		"etag": "\"1b17-tlOzb9ckR4J3V4nFRB2EnuJL/bM\"",
-		"mtime": "2026-11-01T07:05:45.287Z",
-		"size": 6935,
-		"path": "../public/assets/criminal-appeals-BjpTNDOx.js"
+		"etag": "\"27f8-NpSq3JsIUwzutz82ezenBABfocA\"",
+		"mtime": "2026-12-30T08:22:28.179Z",
+		"size": 10232,
+		"path": "../public/assets/crimes-against-women-Du_NxJhQ.js"
 	},
-	"/assets/criminal-matters-CPAGZUtw.js": {
+	"/assets/criminal-matters-B6T4jaRS.js": {
 		"type": "text/javascript; charset=utf-8",
-		"etag": "\"104e-f7yxkNOQprVociLign3v4gMUteI\"",
-		"mtime": "2026-11-01T07:05:45.287Z",
-		"size": 4174,
-		"path": "../public/assets/criminal-matters-CPAGZUtw.js"
+		"etag": "\"104f-HkEznM6a0sELJ5vJbax5gt3881s\"",
+		"mtime": "2026-12-30T08:22:28.179Z",
+		"size": 4175,
+		"path": "../public/assets/criminal-matters-B6T4jaRS.js"
 	},
-	"/assets/cyber-crimes-legal-representation-DE3zLV_3.js": {
-		"type": "text/javascript; charset=utf-8",
-		"etag": "\"3068-mCB80lqVEE6bXwsiA49a7O17+XU\"",
-		"mtime": "2026-11-01T07:05:45.288Z",
-		"size": 12392,
-		"path": "../public/assets/cyber-crimes-legal-representation-DE3zLV_3.js"
+	"/assets/bootstrap-icons-mSm7cUeB.woff2": {
+		"type": "font/woff2",
+		"etag": "\"20b9c-tEH8/5OeJPoJBqN7d4h4i5/du2g\"",
+		"mtime": "2026-12-30T08:22:28.189Z",
+		"size": 134044,
+		"path": "../public/assets/bootstrap-icons-mSm7cUeB.woff2"
 	},
-	"/assets/Disclaimer-CbSAYOZh.js": {
+	"/assets/cyber-crimes-legal-representation-BE9UsDgc.js": {
 		"type": "text/javascript; charset=utf-8",
-		"etag": "\"4b0-/wA4BWxEW2ZVZWx/ZvP++7zt8LI\"",
-		"mtime": "2026-11-01T07:05:45.283Z",
-		"size": 1200,
-		"path": "../public/assets/Disclaimer-CbSAYOZh.js"
+		"etag": "\"308b-TTrDfQR/uE/U9YF9OETeMukHwzg\"",
+		"mtime": "2026-12-30T08:22:28.179Z",
+		"size": 12427,
+		"path": "../public/assets/cyber-crimes-legal-representation-BE9UsDgc.js"
 	},
-	"/assets/divorce-and-mutual-consent-Cq2-aPyc.js": {
+	"/assets/Disclaimer-Fa1twvkH.js": {
 		"type": "text/javascript; charset=utf-8",
-		"etag": "\"2a28-OwIX9wkX5ZyD8ufvEI4Dss7xC54\"",
-		"mtime": "2026-11-01T07:05:45.288Z",
-		"size": 10792,
-		"path": "../public/assets/divorce-and-mutual-consent-Cq2-aPyc.js"
+		"etag": "\"242-emMVxhTLaGQ+QPgPjILvzfkmAj4\"",
+		"mtime": "2026-12-30T08:22:28.169Z",
+		"size": 578,
+		"path": "../public/assets/Disclaimer-Fa1twvkH.js"
 	},
-	"/assets/economic-offences-BMnNNbMe.js": {
+	"/assets/domestic-violence-BojzVE2V.js": {
 		"type": "text/javascript; charset=utf-8",
-		"etag": "\"1b3c-xmmFe/R1ttMJcybug04nZOwKARQ\"",
-		"mtime": "2026-11-01T07:05:45.289Z",
-		"size": 6972,
-		"path": "../public/assets/economic-offences-BMnNNbMe.js"
+		"etag": "\"28a2-SGFWz+CeXQRdEyGJmA++nu8ZecA\"",
+		"mtime": "2026-12-30T08:22:28.179Z",
+		"size": 10402,
+		"path": "../public/assets/domestic-violence-BojzVE2V.js"
 	},
-	"/assets/insurance-claims-DLTOdheZ.js": {
+	"/assets/divorce-and-mutual-consent-D-cC0_B4.js": {
 		"type": "text/javascript; charset=utf-8",
-		"etag": "\"2cfd-pXzX/OPio83xDnjHmx7Swggd3lQ\"",
-		"mtime": "2026-11-01T07:05:45.289Z",
-		"size": 11517,
-		"path": "../public/assets/insurance-claims-DLTOdheZ.js"
+		"etag": "\"2cd7-nqqa7h36H4WHJuwurEczTxOEWIg\"",
+		"mtime": "2026-12-30T08:22:28.179Z",
+		"size": 11479,
+		"path": "../public/assets/divorce-and-mutual-consent-D-cC0_B4.js"
 	},
-	"/assets/domestic-violence-D7bw9PeS.js": {
+	"/assets/economic-offences-DaZhZZCH.js": {
 		"type": "text/javascript; charset=utf-8",
-		"etag": "\"2884-rS0DrCTdz3QzE79bdHdcCLwzwCg\"",
-		"mtime": "2026-11-01T07:05:45.288Z",
-		"size": 10372,
-		"path": "../public/assets/domestic-violence-D7bw9PeS.js"
+		"etag": "\"1b5a-ZM42bSx37bgGSUKKYaarGY86JK8\"",
+		"mtime": "2026-12-30T08:22:28.179Z",
+		"size": 7002,
+		"path": "../public/assets/economic-offences-DaZhZZCH.js"
 	},
-	"/assets/landlord-tenant-BRVB_q1G.js": {
-		"type": "text/javascript; charset=utf-8",
-		"etag": "\"2072-LFq8pPJ1ZR/zfuBh5BtekvFh8Mg\"",
-		"mtime": "2026-11-01T07:05:45.290Z",
-		"size": 8306,
-		"path": "../public/assets/landlord-tenant-BRVB_q1G.js"
+	"/assets/favicon-CR_XVz6Q.ico": {
+		"type": "image/vnd.microsoft.icon",
+		"etag": "\"10be-a6taxm9TcdB+VQ1CzUk/Ozxw1a8\"",
+		"mtime": "2026-12-30T08:22:28.189Z",
+		"size": 4286,
+		"path": "../public/assets/favicon-CR_XVz6Q.ico"
 	},
-	"/assets/intellectual-property-CyIu-jSJ.js": {
+	"/assets/insurance-claims-BoyKZ6HL.js": {
 		"type": "text/javascript; charset=utf-8",
-		"etag": "\"282f-pK5r1l9yrrf2FFfJmVUxtMOuq+8\"",
-		"mtime": "2026-11-01T07:05:45.289Z",
-		"size": 10287,
-		"path": "../public/assets/intellectual-property-CyIu-jSJ.js"
-	},
-	"/assets/intellectual-property-rights-RAYQXJjY.js": {
-		"type": "text/javascript; charset=utf-8",
-		"etag": "\"b63-9ULCrSFZOcUu9jx5f5QjlmKUZnk\"",
-		"mtime": "2026-11-01T07:05:45.290Z",
-		"size": 2915,
-		"path": "../public/assets/intellectual-property-rights-RAYQXJjY.js"
+		"etag": "\"2d20-Lp/bQtoPyixs60UayIWzS63+l0A\"",
+		"mtime": "2026-12-30T08:22:28.179Z",
+		"size": 11552,
+		"path": "../public/assets/insurance-claims-BoyKZ6HL.js"
 	},
 	"/assets/index-CqN5JKXL.css": {
 		"type": "text/css; charset=utf-8",
 		"etag": "\"13b94-tWevWVcF1IUlIZWcneU/cGu/+zY\"",
-		"mtime": "2026-11-01T07:05:45.298Z",
+		"mtime": "2026-12-30T08:22:28.189Z",
 		"size": 80788,
 		"path": "../public/assets/index-CqN5JKXL.css"
 	},
-	"/assets/link-BroVZncT.js": {
+	"/assets/intellectual-property-Dy045iL-.js": {
 		"type": "text/javascript; charset=utf-8",
-		"etag": "\"8aab-BDDyRi0xKbzjvx31qX1k7C7cGbw\"",
-		"mtime": "2026-11-01T07:05:45.290Z",
-		"size": 35499,
-		"path": "../public/assets/link-BroVZncT.js"
+		"etag": "\"2852-MxmZThE4hdiIMr6dbeMngAMacgA\"",
+		"mtime": "2026-12-30T08:22:28.181Z",
+		"size": 10322,
+		"path": "../public/assets/intellectual-property-Dy045iL-.js"
 	},
-	"/assets/index-Dsau9vOV.js": {
+	"/assets/index-TqH6nPHB.js": {
 		"type": "text/javascript; charset=utf-8",
-		"etag": "\"734fb-BxH000TKCgeNfWTbfdS7I8H+fXU\"",
-		"mtime": "2026-11-01T07:05:45.283Z",
-		"size": 472315,
-		"path": "../public/assets/index-Dsau9vOV.js"
+		"etag": "\"78e15-hRMy+9nw9glsHyVs0VIcjYWUBFo\"",
+		"mtime": "2026-12-30T08:22:28.169Z",
+		"size": 495125,
+		"path": "../public/assets/index-TqH6nPHB.js"
 	},
-	"/assets/logo-BRAMDSRE.png": {
+	"/assets/intellectual-property-rights-B9l_56Ty.js": {
+		"type": "text/javascript; charset=utf-8",
+		"etag": "\"b64-LsGn1FH4PWJxI8l2jU7zbAnhARo\"",
+		"mtime": "2026-12-30T08:22:28.181Z",
+		"size": 2916,
+		"path": "../public/assets/intellectual-property-rights-B9l_56Ty.js"
+	},
+	"/assets/landlord-tenant-BfV6W0ob.js": {
+		"type": "text/javascript; charset=utf-8",
+		"etag": "\"2384-HT4eN5N8zKB+0c6/KU8/JO6lde0\"",
+		"mtime": "2026-12-30T08:22:28.181Z",
+		"size": 9092,
+		"path": "../public/assets/landlord-tenant-BfV6W0ob.js"
+	},
+	"/assets/matrimonial-matters-BgJzckK7.js": {
+		"type": "text/javascript; charset=utf-8",
+		"etag": "\"cef-O97u1VIT+ToeME7YMz75A+78Xs0\"",
+		"mtime": "2026-12-30T08:22:28.181Z",
+		"size": 3311,
+		"path": "../public/assets/matrimonial-matters-BgJzckK7.js"
+	},
+	"/assets/logo-g7qsOE61.webp": {
+		"type": "image/webp",
+		"etag": "\"46f2-nQD85B8SNkFJMIAmncAdbHD8XgY\"",
+		"mtime": "2026-12-30T08:22:28.189Z",
+		"size": 18162,
+		"path": "../public/assets/logo-g7qsOE61.webp"
+	},
+	"/assets/logo-header-BEz4uuUE.webp": {
+		"type": "image/webp",
+		"etag": "\"345c-wnUdd/2xyD3P4vDxcznTtXc04gE\"",
+		"mtime": "2026-12-30T08:22:28.189Z",
+		"size": 13404,
+		"path": "../public/assets/logo-header-BEz4uuUE.webp"
+	},
+	"/assets/maintenance-and-alimony-BnAk_o0r.js": {
+		"type": "text/javascript; charset=utf-8",
+		"etag": "\"27a9-eesEv/0Ty2vynzfV284LIe3qIcQ\"",
+		"mtime": "2026-12-30T08:22:28.181Z",
+		"size": 10153,
+		"path": "../public/assets/maintenance-and-alimony-BnAk_o0r.js"
+	},
+	"/assets/ni-act-DymfM69g.js": {
+		"type": "text/javascript; charset=utf-8",
+		"etag": "\"24fd-1hoInzkCwix+MXq0Z9HBtdjwYKk\"",
+		"mtime": "2026-12-30T08:22:28.183Z",
+		"size": 9469,
+		"path": "../public/assets/ni-act-DymfM69g.js"
+	},
+	"/assets/mcd-tribunal-matters-BiZW7uqT.js": {
+		"type": "text/javascript; charset=utf-8",
+		"etag": "\"2b72-LEjUiUfBSL1FIuaLsGIb2mx6ogo\"",
+		"mtime": "2026-12-30T08:22:28.183Z",
+		"size": 11122,
+		"path": "../public/assets/mcd-tribunal-matters-BiZW7uqT.js"
+	},
+	"/assets/nullity-of-marriage-zcYhskTE.js": {
+		"type": "text/javascript; charset=utf-8",
+		"etag": "\"232e-tX6SPkXVERZgUDIqNzrQqY2H4S0\"",
+		"mtime": "2026-12-30T08:22:28.183Z",
+		"size": 9006,
+		"path": "../public/assets/nullity-of-marriage-zcYhskTE.js"
+	},
+	"/assets/offences-against-property-BQ0BEadS.js": {
+		"type": "text/javascript; charset=utf-8",
+		"etag": "\"21d5-kTfT7K3FC+U6pdgQVSc+bRLl1m8\"",
+		"mtime": "2026-12-30T08:22:28.184Z",
+		"size": 8661,
+		"path": "../public/assets/offences-against-property-BQ0BEadS.js"
+	},
+	"/assets/offences-against-the-human-body-DXxNWSyJ.js": {
+		"type": "text/javascript; charset=utf-8",
+		"etag": "\"31f6-y/Z+azMwDyo2/KgeLibHWNFjNrg\"",
+		"mtime": "2026-12-30T08:22:28.184Z",
+		"size": 12790,
+		"path": "../public/assets/offences-against-the-human-body-DXxNWSyJ.js"
+	},
+	"/assets/patent-registration-MVBNoMzV.js": {
+		"type": "text/javascript; charset=utf-8",
+		"etag": "\"2d52-TuCFQTC0Qc+eT5vq+YC8NWut1Jk\"",
+		"mtime": "2026-12-30T08:22:28.185Z",
+		"size": 11602,
+		"path": "../public/assets/patent-registration-MVBNoMzV.js"
+	},
+	"/assets/probate-of-will-B3pNqPqt.js": {
+		"type": "text/javascript; charset=utf-8",
+		"etag": "\"1db2-WqMR025zXtcGq3VXcInu5B9FSCc\"",
+		"mtime": "2026-12-30T08:22:28.185Z",
+		"size": 7602,
+		"path": "../public/assets/probate-of-will-B3pNqPqt.js"
+	},
+	"/assets/property-disputes-B7w42rnw.js": {
+		"type": "text/javascript; charset=utf-8",
+		"etag": "\"2467-0mBqxkXFA16RRQLmHnapVMRUqbg\"",
+		"mtime": "2026-12-30T08:22:28.185Z",
+		"size": 9319,
+		"path": "../public/assets/property-disputes-B7w42rnw.js"
+	},
+	"/assets/favicon-32x32-CJk8-pV2.png": {
 		"type": "image/png",
-		"etag": "\"c027-Qv6lWtTTq4hHzZbI7HLrTuLVkMM\"",
-		"mtime": "2026-11-01T07:05:45.299Z",
-		"size": 49191,
-		"path": "../public/assets/logo-BRAMDSRE.png"
+		"etag": "\"1fdf24-rlBdpeZ/b6qJjun1+qxjTxLWUIk\"",
+		"mtime": "2026-12-30T08:22:28.189Z",
+		"size": 2088740,
+		"path": "../public/assets/favicon-32x32-CJk8-pV2.png"
 	},
-	"/assets/logo-header-dUyXR3kF.png": {
-		"type": "image/png",
-		"etag": "\"9477-8oqKDy4WfzEm8YxFxpRDSsnR/jE\"",
-		"mtime": "2026-11-01T07:05:45.299Z",
-		"size": 38007,
-		"path": "../public/assets/logo-header-dUyXR3kF.png"
-	},
-	"/assets/maintenance-and-alimony-BMWGKTs-.js": {
+	"/assets/public-nuisance-litigation-Bahg9-Ed.js": {
 		"type": "text/javascript; charset=utf-8",
-		"etag": "\"278b-EswuDqaVVwKO/WLRaznOLwkWyRc\"",
-		"mtime": "2026-11-01T07:05:45.291Z",
-		"size": 10123,
-		"path": "../public/assets/maintenance-and-alimony-BMWGKTs-.js"
+		"etag": "\"28b9-Zph/uxz0RGyQhmQEMiXonZv0LHs\"",
+		"mtime": "2026-12-30T08:22:28.185Z",
+		"size": 10425,
+		"path": "../public/assets/public-nuisance-litigation-Bahg9-Ed.js"
 	},
-	"/assets/matrimonial-matters-CXfXdymq.js": {
+	"/assets/recovery-suits-Dxz7NI0M.js": {
 		"type": "text/javascript; charset=utf-8",
-		"etag": "\"cee-H3WlgG1ZRmpHAU2XNoP3dGYlbHc\"",
-		"mtime": "2026-11-01T07:05:45.291Z",
-		"size": 3310,
-		"path": "../public/assets/matrimonial-matters-CXfXdymq.js"
+		"etag": "\"208c-f42rFDj+2XYTlWdyxem70KxRqLk\"",
+		"mtime": "2026-12-30T08:22:28.185Z",
+		"size": 8332,
+		"path": "../public/assets/recovery-suits-Dxz7NI0M.js"
 	},
-	"/assets/nullity-of-marriage-DXsJ7Cb7.js": {
+	"/assets/restitution-of-conjugal-rights-CaDhOOQJ.js": {
 		"type": "text/javascript; charset=utf-8",
-		"etag": "\"230b-oN+JLXrPkA90C8l8d98NWPYEmtg\"",
-		"mtime": "2026-11-01T07:05:45.292Z",
-		"size": 8971,
-		"path": "../public/assets/nullity-of-marriage-DXsJ7Cb7.js"
+		"etag": "\"1fc5-6nRNOQNlf3e/FTUpNZs+5jPh9GA\"",
+		"mtime": "2026-12-30T08:22:28.186Z",
+		"size": 8133,
+		"path": "../public/assets/restitution-of-conjugal-rights-CaDhOOQJ.js"
 	},
-	"/assets/mcd-tribunal-matters-BD-eLCdx.js": {
+	"/assets/Reveal-BtxNxLhg.js": {
 		"type": "text/javascript; charset=utf-8",
-		"etag": "\"2b4f-UVGFgH+FiYaJ0JnDyjNMZav3Ksw\"",
-		"mtime": "2026-11-01T07:05:45.291Z",
-		"size": 11087,
-		"path": "../public/assets/mcd-tribunal-matters-BD-eLCdx.js"
+		"etag": "\"2cd-fdfaQuZNBkCz30T2VI3bC2uSYP8\"",
+		"mtime": "2026-12-30T08:22:28.169Z",
+		"size": 717,
+		"path": "../public/assets/Reveal-BtxNxLhg.js"
 	},
-	"/assets/offences-against-the-human-body-C_nKTSug.js": {
+	"/assets/routes-BCoakRJU.js": {
 		"type": "text/javascript; charset=utf-8",
-		"etag": "\"31d3-zfWfvIGJuRaGbQhOb15F877clws\"",
-		"mtime": "2026-11-01T07:05:45.292Z",
-		"size": 12755,
-		"path": "../public/assets/offences-against-the-human-body-C_nKTSug.js"
+		"etag": "\"1b58-YOOnXBUME0MZFNiAj14nxEyLl0w\"",
+		"mtime": "2026-12-30T08:22:28.186Z",
+		"size": 7e3,
+		"path": "../public/assets/routes-BCoakRJU.js"
 	},
-	"/assets/ni-act-B2f9ccRO.js": {
+	"/assets/rwa-election-matters-NMqdyGHT.js": {
 		"type": "text/javascript; charset=utf-8",
-		"etag": "\"24df-Pxrq9VEzSC62qd/rREgnsKytyDQ\"",
-		"mtime": "2026-11-01T07:05:45.292Z",
-		"size": 9439,
-		"path": "../public/assets/ni-act-B2f9ccRO.js"
+		"etag": "\"2e7e-lfwYY36BH1rTHxQeTeXZudhkMWY\"",
+		"mtime": "2026-12-30T08:22:28.186Z",
+		"size": 11902,
+		"path": "../public/assets/rwa-election-matters-NMqdyGHT.js"
 	},
-	"/assets/offences-against-property-Dq5dVQnb.js": {
+	"/assets/SiteFooter-BYo6kH6R.js": {
 		"type": "text/javascript; charset=utf-8",
-		"etag": "\"21b7-zlbr1loKeAcTKNDjXgvZBRvmmOM\"",
-		"mtime": "2026-11-01T07:05:45.293Z",
-		"size": 8631,
-		"path": "../public/assets/offences-against-property-Dq5dVQnb.js"
+		"etag": "\"3e25-M8Ap7FO+6uLnPfPvEn/KushOUME\"",
+		"mtime": "2026-12-30T08:22:28.169Z",
+		"size": 15909,
+		"path": "../public/assets/SiteFooter-BYo6kH6R.js"
 	},
-	"/assets/patent-registration-BSfZ8Ixz.js": {
+	"/assets/Stagger-MhvK-tg3.js": {
 		"type": "text/javascript; charset=utf-8",
-		"etag": "\"2d34-KPRAVEDzaRs5x206PCHPsfAEt7c\"",
-		"mtime": "2026-11-01T07:05:45.294Z",
-		"size": 11572,
-		"path": "../public/assets/patent-registration-BSfZ8Ixz.js"
+		"etag": "\"1ae-HAYZv1wlOdbp3/NFl/oqEOS+M3w\"",
+		"mtime": "2026-12-30T08:22:28.169Z",
+		"size": 430,
+		"path": "../public/assets/Stagger-MhvK-tg3.js"
 	},
-	"/assets/probate-of-will-D9xW9Qld.js": {
+	"/assets/succession-certificate-CA1lsMKo.js": {
 		"type": "text/javascript; charset=utf-8",
-		"etag": "\"1d94-1NmXVuBpetoE8IPjXhgmq+fVlVM\"",
-		"mtime": "2026-11-01T07:05:45.294Z",
-		"size": 7572,
-		"path": "../public/assets/probate-of-will-D9xW9Qld.js"
+		"etag": "\"1929-GgMXKotkk5GDQkfTw8wTwX6iEBc\"",
+		"mtime": "2026-12-30T08:22:28.186Z",
+		"size": 6441,
+		"path": "../public/assets/succession-certificate-CA1lsMKo.js"
 	},
-	"/assets/property-disputes-Bn48Vqaa.js": {
-		"type": "text/javascript; charset=utf-8",
-		"etag": "\"2449-vexxmOa2edbXOFA9yKCglKWJvqE\"",
-		"mtime": "2026-11-01T07:05:45.294Z",
-		"size": 9289,
-		"path": "../public/assets/property-disputes-Bn48Vqaa.js"
-	},
-	"/assets/recovery-suits-DHRtgqRv.js": {
-		"type": "text/javascript; charset=utf-8",
-		"etag": "\"2069-sJaQP/w8mt2LJ6gWE1ti4g1n26s\"",
-		"mtime": "2026-11-01T07:05:45.295Z",
-		"size": 8297,
-		"path": "../public/assets/recovery-suits-DHRtgqRv.js"
-	},
-	"/assets/public-nuisance-litigation-7aj_hcEK.js": {
-		"type": "text/javascript; charset=utf-8",
-		"etag": "\"2896-xufq4CAfxj4Hfkzd8KJ/6R6u3u0\"",
-		"mtime": "2026-11-01T07:05:45.295Z",
-		"size": 10390,
-		"path": "../public/assets/public-nuisance-litigation-7aj_hcEK.js"
-	},
-	"/assets/rwa-election-matters-8ucvmB5F.js": {
-		"type": "text/javascript; charset=utf-8",
-		"etag": "\"2e5b-Z7FtF0z8z8mDt7f6nNZcZglOfiQ\"",
-		"mtime": "2026-11-01T07:05:45.296Z",
-		"size": 11867,
-		"path": "../public/assets/rwa-election-matters-8ucvmB5F.js"
-	},
-	"/assets/routes-CkKTWsli.js": {
-		"type": "text/javascript; charset=utf-8",
-		"etag": "\"318a-Xtx2/e/TFHR1o93QOxHJSL+F6u8\"",
-		"mtime": "2026-11-01T07:05:45.296Z",
-		"size": 12682,
-		"path": "../public/assets/routes-CkKTWsli.js"
-	},
-	"/assets/restitution-of-conjugal-rights-as3WW38r.js": {
-		"type": "text/javascript; charset=utf-8",
-		"etag": "\"1fa7-E/eLHXFbz60SC4TpeUzeKtNyWjs\"",
-		"mtime": "2026-11-01T07:05:45.295Z",
-		"size": 8103,
-		"path": "../public/assets/restitution-of-conjugal-rights-as3WW38r.js"
-	},
-	"/assets/SiteFooter-CCtMZZiw.js": {
-		"type": "text/javascript; charset=utf-8",
-		"etag": "\"3a43-55wM68w07/FhsB7frDSf6xmw0LI\"",
-		"mtime": "2026-11-01T07:05:45.283Z",
-		"size": 14915,
-		"path": "../public/assets/SiteFooter-CCtMZZiw.js"
-	},
-	"/assets/Stagger-DJj_uV2I.js": {
-		"type": "text/javascript; charset=utf-8",
-		"etag": "\"1ce-GLojZqKTzQjbXFbzNlb47DZ9A40\"",
-		"mtime": "2026-11-01T07:05:45.283Z",
-		"size": 462,
-		"path": "../public/assets/Stagger-DJj_uV2I.js"
-	},
-	"/assets/succession-certificate-CgA2dRhQ.js": {
-		"type": "text/javascript; charset=utf-8",
-		"etag": "\"190b-89zfvD4vQULuqH8EUjGUdQj6ZQI\"",
-		"mtime": "2026-11-01T07:05:45.296Z",
-		"size": 6411,
-		"path": "../public/assets/succession-certificate-CgA2dRhQ.js"
-	},
-	"/assets/styles-BRGCxvbS.css": {
+	"/assets/styles-4yOkWQdK.css": {
 		"type": "text/css; charset=utf-8",
-		"etag": "\"171c5-2116dSZJl4XYnsR8hgJpSgI906o\"",
-		"mtime": "2026-11-01T07:05:45.299Z",
-		"size": 94661,
-		"path": "../public/assets/styles-BRGCxvbS.css"
+		"etag": "\"173fb-cWo6pW+3G3VC0pIhxKOBhU+IRaA\"",
+		"mtime": "2026-12-30T08:22:28.189Z",
+		"size": 95227,
+		"path": "../public/assets/styles-4yOkWQdK.css"
 	},
-	"/assets/trademark-registration-DPp7961Z.js": {
+	"/assets/white-collar-crimes-B_oSBR2D.js": {
 		"type": "text/javascript; charset=utf-8",
-		"etag": "\"27d4-jUMr3Ge2lwn5520J+9OfAGXsYNk\"",
-		"mtime": "2026-11-01T07:05:45.297Z",
-		"size": 10196,
-		"path": "../public/assets/trademark-registration-DPp7961Z.js"
+		"etag": "\"2145-lGHOIZ4EkOEZ/X77ukaTaw3/jxA\"",
+		"mtime": "2026-12-30T08:22:28.188Z",
+		"size": 8517,
+		"path": "../public/assets/white-collar-crimes-B_oSBR2D.js"
 	},
-	"/assets/white-collar-crimes-BTvHLSPr.js": {
+	"/assets/trademark-registration-WXf1Mt5B.js": {
 		"type": "text/javascript; charset=utf-8",
-		"etag": "\"2127-ET+l8RWJTVmOLbTmzETAMT5/xI0\"",
-		"mtime": "2026-11-01T07:05:45.297Z",
-		"size": 8487,
-		"path": "../public/assets/white-collar-crimes-BTvHLSPr.js"
+		"etag": "\"27f2-IGkzP+DeDnb95VihYtVDXwwLaew\"",
+		"mtime": "2026-12-30T08:22:28.188Z",
+		"size": 10226,
+		"path": "../public/assets/trademark-registration-WXf1Mt5B.js"
 	}
 };
 //#endregion
