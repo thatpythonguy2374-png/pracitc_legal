@@ -11,17 +11,16 @@
     "start": "node .output/server/index.mjs",
     "lint": "eslint .",
     "format": "prettier --write ."
-    
   },
   "overrides": {
-  "rolldown": "1.1.5",
-  "lightningcss": "1.33.0"
-},
-"optionalDependencies": {
-  "@rolldown/binding-linux-x64-gnu": "1.1.5",
-  "lightningcss-linux-x64-gnu": "1.33.0",
-  "@tailwindcss/oxide-linux-x64-gnu": "4.3.3"
-},
+    "rolldown": "1.1.5",
+    "lightningcss": "1.33.0"
+  },
+  "optionalDependencies": {
+    "@rolldown/binding-linux-x64-gnu": "1.1.5",
+    "@tailwindcss/oxide-linux-x64-gnu": "4.3.3",
+    "lightningcss-linux-x64-gnu": "1.33.0"
+  },
   "dependencies": {
     "@hookform/resolvers": "^5.2.2",
     "@radix-ui/react-accordion": "^1.2.12",
@@ -80,7 +79,7 @@
     "zod": "^3.24.2"
   },
   "devDependencies": {
-    "@cloudflare/vite-plugin": "^2.2.3",
+    "@cloudflare/vite-plugin": "^1.72.4",
     "@eslint/js": "^9.32.0",
     "@types/node": "^22.16.5",
     "@types/nodemailer": "^8.0.2",
@@ -100,5 +99,4 @@
     "vite": "8.1.5",
     "wrangler": "^4.177.0"
   }
-  
 }
