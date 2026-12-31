@@ -11,7 +11,7 @@ const schema = z.object({
 });
 
 export const sendEnquiry = createServerFn({ method: "POST" })
-  .inputValidator(schema)
+  .validator(schema)
   .handler(async ({ data }) => {
     if (data.website) return { ok: true }; // bot: ignore quietly
 

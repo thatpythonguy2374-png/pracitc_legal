@@ -10,3 +10,8 @@ dist/
 build/
 
 *.log
+.wrangler
+.cloudflare
+.output
+dist
+.env
